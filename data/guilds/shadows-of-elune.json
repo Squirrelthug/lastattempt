@@ -2392,10 +2392,10 @@
     "active_spec_role": "DPS",
     "gender": "male",
     "faction": "alliance",
-    "achievement_points": 49180,
+    "achievement_points": 49185,
     "region": "us",
     "realm": "Proudmoore",
-    "last_crawled_at": "2026-11-24T05:34:35.000Z",
+    "last_crawled_at": "2026-11-29T00:06:40.000Z",
     "profile_url": "https://raiderio.com/characters/us/proudmoore/Humviy",
     "profile_banner": "alliancebanner1"
    }
@@ -4357,7 +4357,7 @@
     "achievement_points": 37230,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-11-27T21:43:47.000Z",
+    "last_crawled_at": "2026-11-29T03:44:56.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Annadar",
     "profile_banner": "alliancebanner18"
    }
