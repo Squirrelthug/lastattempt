@@ -465,10 +465,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 25205,
+    "achievement_points": 25215,
     "region": "us",
     "realm": "Dalaran",
-    "last_crawled_at": "2026-11-04T19:15:18.000Z",
+    "last_crawled_at": "2026-11-30T05:47:01.000Z",
     "profile_url": "https://raiderio.com/characters/us/dalaran/Hialoshi",
     "profile_banner": "alliancebanner1"
    }
@@ -6857,10 +6857,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "horde",
-    "achievement_points": 25140,
+    "achievement_points": 25150,
     "region": "us",
     "realm": "Tichondrius",
-    "last_crawled_at": "2026-11-10T05:33:45.000Z",
+    "last_crawled_at": "2026-11-30T04:43:43.000Z",
     "profile_url": "https://raiderio.com/characters/us/tichondrius/Thalmaerix",
     "profile_banner": "hordebanner1"
    }
