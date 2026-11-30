@@ -2081,14 +2081,14 @@
     "name": "W\u00f2rgen",
     "race": "Worgen",
     "class": "Warrior",
-    "active_spec_name": "Fury",
+    "active_spec_name": "Arms",
     "active_spec_role": "DPS",
     "gender": "male",
     "faction": "alliance",
     "achievement_points": 34930,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-28T15:39:39.000Z",
+    "last_crawled_at": "2026-11-29T20:46:46.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/W\u00f2rgen",
     "profile_banner": "alliancebanner1"
    }
@@ -4411,7 +4411,7 @@
     "achievement_points": 37230,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-11-27T00:19:46.000Z",
+    "last_crawled_at": "2026-11-29T22:47:57.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Aribelle",
     "profile_banner": "alliancebanner18"
    }
@@ -4837,14 +4837,14 @@
     "name": "Gealtachta",
     "race": "Night Elf",
     "class": "Druid",
-    "active_spec_name": "Guardian",
-    "active_spec_role": "TANK",
+    "active_spec_name": "Feral",
+    "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
     "achievement_points": 26300,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-28T01:22:48.000Z",
+    "last_crawled_at": "2026-11-29T17:59:45.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Gealtachta",
     "profile_banner": "alliancebanner18"
    }
@@ -5978,7 +5978,7 @@
     "achievement_points": 43755,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-18T03:38:51.000Z",
+    "last_crawled_at": "2026-11-29T17:02:41.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Glaivewaifu",
     "profile_banner": "alliancebanner1"
    }
@@ -6425,10 +6425,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 31770,
+    "achievement_points": 31780,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-22T18:51:44.000Z",
+    "last_crawled_at": "2026-11-29T18:56:45.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Lavamage",
     "profile_banner": "alliancebanner1"
    }
