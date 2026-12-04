@@ -807,10 +807,10 @@
     "active_spec_role": "TANK",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 25205,
+    "achievement_points": 25215,
     "region": "us",
     "realm": "Dalaran",
-    "last_crawled_at": "2026-11-26T18:22:48.000Z",
+    "last_crawled_at": "2026-12-03T18:23:54.000Z",
     "profile_url": "https://raiderio.com/characters/us/dalaran/Vynstrinar",
     "profile_banner": "alliancebanner1"
    }
@@ -1685,14 +1685,14 @@
     "name": "Klaszy",
     "race": "Night Elf",
     "class": "Demon Hunter",
-    "active_spec_name": "Devourer",
+    "active_spec_name": "Havoc",
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 31265,
+    "achievement_points": 31340,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-10-22T05:25:34.000Z",
+    "last_crawled_at": "2026-12-03T08:59:48.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Klaszy",
     "profile_banner": "alliancebanner1"
    }
@@ -4357,7 +4357,7 @@
     "achievement_points": 37230,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-01T05:34:44.000Z",
+    "last_crawled_at": "2026-12-03T21:24:51.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Annadar",
     "profile_banner": "alliancebanner18"
    }
@@ -7649,10 +7649,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 26890,
+    "achievement_points": 26960,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-01T05:34:44.000Z",
+    "last_crawled_at": "2026-12-03T22:11:57.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Barkpriest",
     "profile_banner": "alliancebanner1"
    }
@@ -9308,7 +9308,7 @@
     "achievement_points": 49450,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-23T03:59:35.000Z",
+    "last_crawled_at": "2026-12-03T07:33:54.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Ishymaell",
     "profile_banner": "alliancebanner1"
    }
@@ -11126,7 +11126,7 @@
     "achievement_points": 29775,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-25T19:21:56.000Z",
+    "last_crawled_at": "2026-12-04T03:18:54.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Goldenapples",
     "profile_banner": "alliancebanner1"
    }
@@ -11234,7 +11234,7 @@
     "achievement_points": 22750,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-22T16:18:27.000Z",
+    "last_crawled_at": "2026-12-04T06:13:03.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Xsteeldruid",
     "profile_banner": "alliancebanner1"
    }
