@@ -48,7 +48,7 @@
     "realm": 4
    },
    "heroic": {
-    "world": 5383,
+    "world": 5384,
     "region": 1751,
     "realm": 9
    },
@@ -429,10 +429,10 @@
     "active_spec_role": "DPS",
     "gender": "male",
     "faction": "horde",
-    "achievement_points": 26440,
+    "achievement_points": 26450,
     "region": "us",
     "realm": "Area 52",
-    "last_crawled_at": "2026-12-01T05:34:43.000Z",
+    "last_crawled_at": "2026-12-04T19:34:01.000Z",
     "profile_url": "https://raiderio.com/characters/us/area-52/Dlonzo",
     "profile_banner": "hordebanner1"
    }
@@ -1242,7 +1242,7 @@
     "achievement_points": 38900,
     "region": "us",
     "realm": "Bleeding Hollow",
-    "last_crawled_at": "2026-11-25T11:32:36.000Z",
+    "last_crawled_at": "2026-12-04T10:32:01.000Z",
     "profile_url": "https://raiderio.com/characters/us/bleeding-hollow/Halvo",
     "profile_banner": "hordebanner1"
    }
@@ -1944,7 +1944,7 @@
     "achievement_points": 45825,
     "region": "us",
     "realm": "Eredar",
-    "last_crawled_at": "2026-12-02T23:25:55.000Z",
+    "last_crawled_at": "2026-12-05T00:45:57.000Z",
     "profile_url": "https://raiderio.com/characters/us/eredar/Space",
     "profile_banner": "classbanner_death-knight1"
    }
@@ -4447,7 +4447,7 @@
     "achievement_points": 19205,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-10-22T05:26:32.000Z",
+    "last_crawled_at": "2026-12-04T23:14:53.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Sabenthemage",
     "profile_banner": "",
     "use_animated_banner": false
@@ -4841,10 +4841,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 26300,
+    "achievement_points": 26310,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-02T20:11:56.000Z",
+    "last_crawled_at": "2026-12-04T14:39:53.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Gealtachta",
     "profile_banner": "alliancebanner18"
    }
@@ -6932,7 +6932,7 @@
     "achievement_points": 13395,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-10T05:34:44.000Z",
+    "last_crawled_at": "2026-12-04T18:37:50.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Smallarcana",
     "profile_banner": "alliancebanner1"
    }
