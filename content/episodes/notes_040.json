@@ -1,0 +1,403 @@
+{
+  "episode": "040",
+  "date": "2026-11-14",
+  "subtitle": "Forever's Second Week (Solo Short)",
+  "logo": "../media/last_attempt_logo.png",
+  "intro": {
+    "solo": true,
+    "heads_up": "Quick heads-up before we dive in: Templrivanho is out this week, so this is a shorter solo episode covering Forever's second week, November 7 through 14. The big discussion stories, leveling and gold, faction balance, Season 3 raid design and the state of retail, are saved for next episode when we're both here.",
+    "rundown": [
+      "Blizzard putting Windfury back at the heart of Enhancement Shaman",
+      "the fallout from Monday's server crash",
+      "the best of the week's Forever hotfix notes",
+      "Forever's paid upgrades and the Skyborne",
+      "and we'll close out with lore, a fireside story, and a Forever team in a good mood"
+    ]
+  },
+  "items": [
+    {
+      "deck_only": true,
+      "title": "Last Attempt: A WoW Guildcast",
+      "tab": "Open",
+      "category": "Episode 040",
+      "synopsis": "",
+      "points": [],
+      "questions": [],
+      "sources": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_00_open.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Windfury Back at the Heart of Enhancement",
+      "tab": "Enhancement",
+      "category": "World of Warcraft: Forever, Class Tuning",
+      "synopsis": "A week after the Shaman Discord shut itself down, Blizzard reworked Enhancement to put Windfury back at the center.",
+      "points": [
+        "the Classic Shaman Discord shutting down in protest last week, and Enhancement getting a big rework this week",
+        "Stormstrike dropping to 100% weapon damage (was 150%), cooldown up to 8 seconds (was 6)",
+        "Mental Dexterity's Intellect to Attack Power ratio cut to 33/66/100% (was 50/100/150%)",
+        "Maelstrom Weapon now 20% faster, cheaper casts per stack at every rank, procs scaling 6 to 10 times a minute",
+        "weapon imbues and weapon totems finally stacking, so Windfury Weapon and Windfury Totem both proc",
+        {
+          "text": "Blizzard saying the beta changes pushed Enhancement away from Windfury, which belongs \"at the heart of the specialization\"",
+          "sub": "their read: Enhancement was favoring Spell Power and Intellect gear too heavily"
+        },
+        "doing it now, before raids open, so nobody wins contested caster gear that loses its value later",
+        "the changes slipping a day after \"an unexpected delay in deployment\", live November 12 at 10:45 a.m. PST",
+        "Windfury Totem now proccing off every melee ability, just not off-hand strikes like Whirlwind or Mutilate",
+        "Retribution's Unsealed Fury no longer echoing Windfury Totem attacks"
+      ],
+      "questions": [
+        "Shamans: does the rework win you back, or did it come too late? Let us know in the comments or on Discord.",
+        "Is changing a spec this much before raids open the right timing?"
+      ],
+      "sources": [
+        {
+          "label": "Blizzard, WoW: Forever Hotfixes (November 10 and 13)",
+          "url": "https://worldofwarcraft.blizzard.com/news/24315281/wow-forever-hotfixes-november-13-2026"
+        },
+        {
+          "label": "Blizzard forums, WoW: Forever Hotfixes, deployment delay notice (Kaivax)",
+          "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-13-2026/2403040/9"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_02_compare.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_03_quote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_04_bullets.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_05_timeline.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_06_questions.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Monday's Crash, Refunds and Item Restoration",
+      "tab": "Server Crash",
+      "category": "World of Warcraft: Forever, Blue Posts",
+      "synopsis": "Monday's server problems cost players training and totems, and as of November 14 Item Restoration was still offline.",
+      "points": [
+        "Forever's servers having issues on Monday, November 9",
+        "anyone who bought class training between 1:17 and 2:17 p.m. PST losing it",
+        "Blizzard mailing back the gold for that training on November 13",
+        {
+          "text": "Shamans losing totems in the crash, with a fix out the next day",
+          "sub": "make bag space and relog to get them back"
+        },
+        "the Item Restoration service disabled November 11 over \"a critical bug\"",
+        "BlizzardCS on X November 13: \"Customer Support is unable to bypass the service being offline\"",
+        "BlizzardCS on November 14: ticket volume \"fairly high\" and responses delayed, no estimate",
+        "BlizzardCS: \"Customer Support has zero involvement with game updates\""
+      ],
+      "questions": [
+        "Did you lose anything in Monday's crash, and did you get it back? Tell us in the comments.",
+        "How long can Forever go without Item Restoration before it becomes a real problem?"
+      ],
+      "sources": [
+        {
+          "label": "Blizzard forums: Lost Training Purchase Refunds: November 13 (Kaivax)",
+          "url": "https://us.forums.blizzard.com/en/wow/t/lost-training-purchase-refunds-november-13/2415068/1"
+        },
+        {
+          "label": "Blizzard forums: Bugged/missing shaman totems since Monday's server chaos (Kaivax)",
+          "url": "https://us.forums.blizzard.com/en/wow/t/buggedmissing-shaman-totems-since-mondays-server-chaos/2409772/2"
+        },
+        {
+          "label": "Blizzard, WoW: Forever Hotfixes (November 11, Customer Support)",
+          "url": "https://worldofwarcraft.blizzard.com/news/24315281/wow-forever-hotfixes-november-13-2026"
+        },
+        {
+          "label": "X, @BlizzardCS: Item Restoration unavailable (November 13)",
+          "url": "https://x.com/BlizzardCS/status/2121362780980687251"
+        },
+        {
+          "label": "X, @BlizzardCS: ticket volume (November 14)",
+          "url": "https://x.com/BlizzardCS/status/2121680143538119155"
+        },
+        {
+          "label": "X, @BlizzardCS: zero involvement with game updates (November 13)",
+          "url": "https://x.com/BlizzardCS/status/2121330918753198512"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_02_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_02_02_timeline.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_02_03_quote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_02_04_bullets.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_02_05_questions.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Hotfix Highlights: Wrack, Judgements and Library Fees",
+      "tab": "Hotfixes",
+      "category": "World of Warcraft: Forever, Hotfixes",
+      "synopsis": "Four days of Forever hotfixes this week, with a new Wrack, ranged Judgements and the best patch-note jokes yet.",
+      "points": [
+        {
+          "text": "Affliction's Wrack now making your DoTs tick 100% faster while you channel it",
+          "sub": "Bane of Agony still lasts 24 seconds, it just ticks twice as often"
+        },
+        "and the time it skips is kept even after you stop channeling; Wrack's own damage down 30%",
+        "Judgement now a ranged attack using ranged hit, except Judgement of Command, which stays melee",
+        "Hunter pets had 150% health by mistake, now 115%; the Beast Mastery hawk hitting about 80% harder",
+        "Resto Druid Wild Growth healing doubled to 6.6%, but no more casting it on the move",
+        "Swiftstrike Shot and Swiftfeather Arrow no longer Bind-on-Pickup, flagged now since it may change profession choice",
+        "Blessed Band of Light swappable for a Channeler's Ring at Pix Xizzix \"until raids open\"",
+        "Shatterspear Trolls no longer giving XP: \"They're dancers, not fighters!\"",
+        "two librarians taking books again: \"Our outstanding library fees have been paid\"",
+        "Auction House changes pulled from the notes and moved to the November 17 maintenance"
+      ],
+      "questions": [
+        "Which of these changes hits your class the hardest?",
+        "Best patch-note joke of the week? Drop yours in the comments."
+      ],
+      "sources": [
+        {
+          "label": "Blizzard, WoW: Forever Hotfixes (November 9 to 13)",
+          "url": "https://worldofwarcraft.blizzard.com/news/24315281/wow-forever-hotfixes-november-13-2026"
+        },
+        {
+          "label": "Blizzard forums, WoW: Forever Hotfixes, Auction House changes moved (Kaivax)",
+          "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-13-2026/2403040/7"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_03_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_03_02_longquote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_03_03_bullets.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_03_04_bullets.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_03_05_quote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_03_06_questions.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Forever's Paid Upgrades",
+      "tab": "Upgrades",
+      "category": "World of Warcraft: Forever, Shop",
+      "synopsis": "Forever comes with your sub, but the new Skyborne race sits in a paid upgrade.",
+      "points": [
+        "Forever included with a subscription or Game Time, upgrade editions optional on the Battle.net Shop",
+        "Skyborne Heroic Pack: access to the Skyborne race and the Zephras Isle starting experience",
+        {
+          "text": "plus the Cerulean Prideclaw mount, which still needs riding bought in game",
+          "sub": "also Shen'dorei Skyseer's Garb, a rucksack, a Windwell toy and housing decor for retail"
+        },
+        "Skyborne Epic Pack adding 30 days of Game Time, more cosmetics, tabards and pets",
+        "Warcraft Forever Collection adding Warcraft III: Reforged and the Forsaken Kingdom campaign",
+        "Forsaken Kingdom covering the fall of Lordaeron, the Undercity and the first Forsaken Paladin",
+        "the Collection only on sale through January 11, 2027",
+        "the game's new playable race behind a purchase"
+      ],
+      "questions": [
+        "Is paying for a race fair when the game itself comes with the sub?",
+        "Did you buy a pack, and was it for the Skyborne? Let us know."
+      ],
+      "sources": [
+        {
+          "label": "Blizzard, Purchase World of Warcraft: Forever Upgrades and Begin Your Next Journey in Azeroth",
+          "url": "https://worldofwarcraft.blizzard.com/news/24317866/purchase-world-of-warcraft-forever-upgrades-and-begin-your-next-journey-in-azeroth"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_04_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_04_02_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_04_03_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_04_04_art.png",
+          "caption": ""
+        },
+        {
+          "type": "youtube",
+          "id": "I1kXClUCyuA",
+          "caption": "Warcraft III Reforged: Forsaken Kingdom | Launch Trailer",
+          "start": 0
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_04_05_questions.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Lore, a Fireside Story and a Happy Forever Team",
+      "tab": "Lore & Mood",
+      "category": "World of Warcraft: Forever, Community",
+      "synopsis": "Blizzard leaned into Forever's story this week, and the team is clearly enjoying the launch.",
+      "points": [
+        "Forever Podcast episode 7, the lore episode, with Aggrend and Lore Historian Lead Sean Copeland",
+        "hosted by Countdown To Classic, with PlatinumWoW and Nobbel as guests",
+        "@Warcraft: \"Lore enjoyers, your moment has arrived!\"",
+        "Clay Stone calling it one of his favorite episodes so far",
+        "\"Cost of Honor\", a new Forever short story written by Jonathan Maberry",
+        "Demar Brant telling the Riverglades' history around a campfire, narrated by Peter Jessop",
+        "Clay Stone on X: \"one week into WoW Forever and still seeing more and more players join us\"",
+        "Holly Longdale, on a death-metal guitarist playing Forever on a Steam Deck mid-show: \"Rock on...Forever!\"",
+        "@Warcraft: \"You do not have to burn yourself on every campfire you come across\""
+      ],
+      "questions": [
+        "Are you following Forever's new story, or is it all about the leveling?",
+        "What does the team's mood tell us about how Forever is really doing?"
+      ],
+      "sources": [
+        {
+          "label": "Blizzard, Watch the WoW: Forever Podcast, The Lore Episode",
+          "url": "https://worldofwarcraft.blizzard.com/news/24316981/watch-the-wow-forever-podcast-the-lore-episode"
+        },
+        {
+          "label": "Blizzard, Watch the WoW: Forever Short Story, \"Cost of Honor\"",
+          "url": "https://worldofwarcraft.blizzard.com/news/24316096/watch-the-wow-forever-short-story-cost-of-honor"
+        },
+        {
+          "label": "X, @Warcraft: Lore enjoyers, your moment has arrived (November 12)",
+          "url": "https://x.com/Warcraft/status/2120934812756128199"
+        },
+        {
+          "label": "X, @ClaytonStone: one of my favorite episodes (November 12)",
+          "url": "https://x.com/ClaytonStone/status/2121026742337052763"
+        },
+        {
+          "label": "X, @ClaytonStone: more and more players (November 13)",
+          "url": "https://x.com/ClaytonStone/status/2121119190497247452"
+        },
+        {
+          "label": "X, @TheWindstalker: Rock on...Forever (November 11)",
+          "url": "https://x.com/TheWindstalker/status/2120616053462204604"
+        },
+        {
+          "label": "X, @Warcraft: campfire reminder (November 14)",
+          "url": "https://x.com/Warcraft/status/2121634261501395302"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_02_quote.png",
+          "caption": ""
+        },
+        {
+          "type": "youtube",
+          "id": "a_fLWei5KwE",
+          "caption": "Turbo Nerds Lore-ing Out | Episode 7, The WoW: Forever Podcast",
+          "start": 0
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_03_art.png",
+          "caption": ""
+        },
+        {
+          "type": "youtube",
+          "id": "T7PpOTST2ds",
+          "caption": "\"Cost of Honor\" | World of Warcraft: Forever",
+          "start": 0
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_04_quote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_05_quote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_06_questions.png",
+          "caption": ""
+        }
+      ]
+    }
+  ]
+}
