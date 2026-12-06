@@ -4837,14 +4837,14 @@
     "name": "Gealtachta",
     "race": "Night Elf",
     "class": "Druid",
-    "active_spec_name": "Balance",
+    "active_spec_name": "Feral",
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
     "achievement_points": 26310,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-05T03:27:04.000Z",
+    "last_crawled_at": "2026-12-05T23:25:02.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Gealtachta",
     "profile_banner": "alliancebanner18"
    }
@@ -5816,7 +5816,7 @@
     "achievement_points": 48230,
     "region": "us",
     "realm": "Area 52",
-    "last_crawled_at": "2026-12-01T05:43:44.000Z",
+    "last_crawled_at": "2026-12-05T20:07:55.000Z",
     "profile_url": "https://raiderio.com/characters/us/area-52/Feralevoker",
     "profile_banner": "hordebanner1"
    }
