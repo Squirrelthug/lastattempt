@@ -1941,10 +1941,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "horde",
-    "achievement_points": 45825,
+    "achievement_points": 45840,
     "region": "us",
     "realm": "Eredar",
-    "last_crawled_at": "2026-12-05T00:45:57.000Z",
+    "last_crawled_at": "2026-12-06T20:48:02.000Z",
     "profile_url": "https://raiderio.com/characters/us/eredar/Space",
     "profile_banner": "classbanner_death-knight1"
    }
@@ -4012,10 +4012,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 17355,
+    "achievement_points": 17365,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-02T21:25:11.000Z",
+    "last_crawled_at": "2026-12-06T17:19:59.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Venndia",
     "profile_banner": "alliancebanner1"
    }
@@ -4411,7 +4411,7 @@
     "achievement_points": 37230,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-01T00:07:58.000Z",
+    "last_crawled_at": "2026-12-06T20:38:02.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Aribelle",
     "profile_banner": "alliancebanner18"
    }
@@ -4447,7 +4447,7 @@
     "achievement_points": 19205,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-04T23:14:53.000Z",
+    "last_crawled_at": "2026-12-06T22:12:57.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Sabenthemage",
     "profile_banner": "",
     "use_animated_banner": false
@@ -4844,7 +4844,7 @@
     "achievement_points": 26310,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-05T23:25:02.000Z",
+    "last_crawled_at": "2026-12-06T18:53:59.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Gealtachta",
     "profile_banner": "alliancebanner18"
    }
@@ -8480,7 +8480,7 @@
     "achievement_points": 23225,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-02T18:49:54.000Z",
+    "last_crawled_at": "2026-12-06T17:05:02.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Lockjom",
     "profile_banner": "alliancebanner1"
    }
@@ -11159,10 +11159,10 @@
     "active_spec_role": "DPS",
     "gender": "male",
     "faction": "alliance",
-    "achievement_points": 31780,
+    "achievement_points": 31810,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-23T20:36:32.000Z",
+    "last_crawled_at": "2026-12-06T20:09:56.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Lavapaladin",
     "profile_banner": "alliancebanner1"
    }
