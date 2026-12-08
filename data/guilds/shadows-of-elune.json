@@ -4,7 +4,7 @@
  "faction": "alliance",
  "region": "us",
  "realm": "Lightbringer",
- "last_crawled_at": "2026-12-01T05:33:53.000Z",
+ "last_crawled_at": "2026-12-08T03:19:56.000Z",
  "profile_url": "https://raiderio.com/guilds/us/lightbringer/Shadows%20of%20Elune",
  "raid_rankings": {
   "tier-mn-1": {
@@ -666,7 +666,7 @@
     "achievement_points": 32835,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-17T05:33:22.000Z",
+    "last_crawled_at": "2026-12-08T03:20:58.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Addiknight",
     "profile_banner": "alliancebanner1"
    }
@@ -774,7 +774,7 @@
     "achievement_points": 34625,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-03T00:28:01.000Z",
+    "last_crawled_at": "2026-12-08T03:20:59.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Ellyriax",
     "profile_banner": "alliancebanner1"
    }
@@ -1080,7 +1080,7 @@
     "achievement_points": 31340,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-03T04:30:49.000Z",
+    "last_crawled_at": "2026-12-08T03:20:57.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Bromeatigans",
     "profile_banner": "alliancebanner1"
    }
@@ -1242,7 +1242,7 @@
     "achievement_points": 38900,
     "region": "us",
     "realm": "Bleeding Hollow",
-    "last_crawled_at": "2026-12-04T10:32:01.000Z",
+    "last_crawled_at": "2026-12-08T03:20:57.000Z",
     "profile_url": "https://raiderio.com/characters/us/bleeding-hollow/Halvo",
     "profile_banner": "hordebanner1"
    }
@@ -1937,14 +1937,14 @@
     "name": "Space",
     "race": "Blood Elf",
     "class": "Death Knight",
-    "active_spec_name": "Frost",
-    "active_spec_role": "DPS",
+    "active_spec_name": "Blood",
+    "active_spec_role": "TANK",
     "gender": "female",
     "faction": "horde",
     "achievement_points": 45840,
     "region": "us",
     "realm": "Eredar",
-    "last_crawled_at": "2026-12-06T20:48:02.000Z",
+    "last_crawled_at": "2026-12-08T03:20:59.000Z",
     "profile_url": "https://raiderio.com/characters/us/eredar/Space",
     "profile_banner": "classbanner_death-knight1"
    }
@@ -2016,7 +2016,7 @@
     "achievement_points": 23225,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-13T13:29:58.000Z",
+    "last_crawled_at": "2026-12-08T03:20:57.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Cupcak\u00eb",
     "profile_banner": "alliancebanner1"
    }
@@ -2088,7 +2088,7 @@
     "achievement_points": 34930,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-02T03:01:48.000Z",
+    "last_crawled_at": "2026-12-08T03:20:58.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/W\u00f2rgen",
     "profile_banner": "alliancebanner1"
    }
@@ -2269,7 +2269,7 @@
     "achievement_points": 14260,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-10T05:33:43.000Z",
+    "last_crawled_at": "2026-12-08T03:20:57.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Moonyy",
     "profile_banner": "alliancebanner15"
    }
@@ -2611,7 +2611,7 @@
     "achievement_points": 18585,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-10T05:33:43.000Z",
+    "last_crawled_at": "2026-12-08T03:20:57.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Markymeta",
     "profile_banner": "alliancebanner1"
    }
@@ -2791,7 +2791,7 @@
     "achievement_points": 29730,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-14T08:55:05.000Z",
+    "last_crawled_at": "2026-12-08T03:20:59.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Cornfucius",
     "profile_banner": "alliancebanner4"
    }
@@ -2809,7 +2809,7 @@
     "achievement_points": 21190,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-10T05:33:44.000Z",
+    "last_crawled_at": "2026-12-08T03:20:58.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Chowito",
     "profile_banner": "classbanner_monk1"
    }
@@ -3025,7 +3025,7 @@
     "achievement_points": 14695,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-10T05:33:45.000Z",
+    "last_crawled_at": "2026-12-08T03:20:58.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Konvicktion",
     "profile_banner": "classbanner_death-knight1"
    }
@@ -3385,7 +3385,7 @@
     "achievement_points": 18945,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-10T05:32:45.000Z",
+    "last_crawled_at": "2026-12-08T03:20:58.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Domimommy",
     "profile_banner": "alliancebanner1"
    }
@@ -3727,7 +3727,7 @@
     "achievement_points": 15775,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-25T19:13:55.000Z",
+    "last_crawled_at": "2026-12-08T03:20:57.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Kapnandrew",
     "profile_banner": "alliancebanner1"
    }
@@ -3943,7 +3943,7 @@
     "achievement_points": 31755,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-17T05:33:23.000Z",
+    "last_crawled_at": "2026-12-08T03:20:57.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Narivi",
     "profile_banner": "alliancebanner1"
    }
@@ -4321,7 +4321,7 @@
     "achievement_points": 37230,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-11-27T02:03:55.000Z",
+    "last_crawled_at": "2026-12-07T23:44:11.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Kez\u00ed",
     "profile_banner": "alliancebanner18"
    }
@@ -4357,7 +4357,7 @@
     "achievement_points": 37235,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-07T07:23:04.000Z",
+    "last_crawled_at": "2026-12-08T10:24:16.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Annadar",
     "profile_banner": "alliancebanner18"
    }
@@ -4408,10 +4408,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 37230,
+    "achievement_points": 37235,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-06T20:38:02.000Z",
+    "last_crawled_at": "2026-12-08T03:20:59.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Aribelle",
     "profile_banner": "alliancebanner18"
    }
@@ -4837,14 +4837,14 @@
     "name": "Gealtachta",
     "race": "Night Elf",
     "class": "Druid",
-    "active_spec_name": "Feral",
-    "active_spec_role": "DPS",
+    "active_spec_name": "Guardian",
+    "active_spec_role": "TANK",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 26310,
+    "achievement_points": 26320,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-06T18:53:59.000Z",
+    "last_crawled_at": "2026-12-08T03:20:58.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Gealtachta",
     "profile_banner": "alliancebanner18"
    }
@@ -5114,7 +5114,7 @@
     "achievement_points": 41340,
     "region": "us",
     "realm": "Lothar",
-    "last_crawled_at": "2026-12-01T05:34:44.000Z",
+    "last_crawled_at": "2026-12-08T03:21:00.000Z",
     "profile_url": "https://raiderio.com/characters/us/lothar/Mobius",
     "profile_banner": "alliancebanner1"
    }
@@ -5204,7 +5204,7 @@
     "achievement_points": 14260,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-10T05:34:44.000Z",
+    "last_crawled_at": "2026-12-08T03:20:58.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Mooncaliber",
     "profile_banner": "alliancebanner1"
    }
@@ -5240,7 +5240,7 @@
     "achievement_points": 15175,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-23T06:23:28.000Z",
+    "last_crawled_at": "2026-12-08T03:20:58.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Maplepally",
     "profile_banner": "covenantbanner_kyrian"
    }
@@ -5582,7 +5582,7 @@
     "achievement_points": 22725,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-10T05:33:44.000Z",
+    "last_crawled_at": "2026-12-08T03:20:59.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Xillidanjr",
     "profile_banner": "classbanner_demon-hunter1"
    }
@@ -5600,7 +5600,7 @@
     "achievement_points": 20635,
     "region": "us",
     "realm": "Tichondrius",
-    "last_crawled_at": "2026-11-10T05:33:46.000Z",
+    "last_crawled_at": "2026-12-08T03:20:59.000Z",
     "profile_url": "https://raiderio.com/characters/us/tichondrius/Staszia",
     "profile_banner": "hordebanner1"
    }
@@ -5795,10 +5795,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 20440,
+    "achievement_points": 20465,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-02T19:50:49.000Z",
+    "last_crawled_at": "2026-12-08T03:20:58.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Shinochu",
     "profile_banner": "alliancebanner1"
    }
@@ -5816,7 +5816,7 @@
     "achievement_points": 48230,
     "region": "us",
     "realm": "Area 52",
-    "last_crawled_at": "2026-12-05T20:07:55.000Z",
+    "last_crawled_at": "2026-12-08T03:21:00.000Z",
     "profile_url": "https://raiderio.com/characters/us/area-52/Feralevoker",
     "profile_banner": "hordebanner1"
    }
@@ -5978,7 +5978,7 @@
     "achievement_points": 43755,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-29T17:02:41.000Z",
+    "last_crawled_at": "2026-12-08T03:21:00.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Glaivewaifu",
     "profile_banner": "alliancebanner1"
    }
@@ -6140,7 +6140,7 @@
     "achievement_points": 52290,
     "region": "us",
     "realm": "Stormrage",
-    "last_crawled_at": "2026-12-01T05:34:46.000Z",
+    "last_crawled_at": "2026-12-08T05:21:01.000Z",
     "profile_url": "https://raiderio.com/characters/us/stormrage/Farne",
     "profile_banner": "alliancebanner1"
    }
@@ -6230,7 +6230,7 @@
     "achievement_points": 23225,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-10T05:34:45.000Z",
+    "last_crawled_at": "2026-12-08T03:20:59.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Totjom",
     "profile_banner": "alliancebanner1"
    }
@@ -6857,10 +6857,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "horde",
-    "achievement_points": 25150,
+    "achievement_points": 25180,
     "region": "us",
     "realm": "Tichondrius",
-    "last_crawled_at": "2026-11-30T04:43:43.000Z",
+    "last_crawled_at": "2026-12-08T03:20:59.000Z",
     "profile_url": "https://raiderio.com/characters/us/tichondrius/Thalmaerix",
     "profile_banner": "hordebanner1"
    }
@@ -6932,7 +6932,7 @@
     "achievement_points": 13395,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-04T18:37:50.000Z",
+    "last_crawled_at": "2026-12-08T03:20:58.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Smallarcana",
     "profile_banner": "alliancebanner1"
    }
@@ -6983,10 +6983,10 @@
     "active_spec_role": "HEALING",
     "gender": "male",
     "faction": "alliance",
-    "achievement_points": 17355,
+    "achievement_points": 17365,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-10T05:33:46.000Z",
+    "last_crawled_at": "2026-12-08T03:20:58.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Cheestick",
     "profile_banner": "alliancebanner1"
    }
@@ -7184,7 +7184,7 @@
     "achievement_points": 47995,
     "region": "us",
     "realm": "Area 52",
-    "last_crawled_at": "2026-11-10T05:34:45.000Z",
+    "last_crawled_at": "2026-12-08T03:20:59.000Z",
     "profile_url": "https://raiderio.com/characters/us/area-52/Feraldeath",
     "profile_banner": "alliancebanner1"
    }
@@ -7652,7 +7652,7 @@
     "achievement_points": 26960,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-03T22:11:57.000Z",
+    "last_crawled_at": "2026-12-08T03:20:57.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Barkpriest",
     "profile_banner": "alliancebanner1"
    }
@@ -7796,7 +7796,7 @@
     "achievement_points": 17275,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-06T10:08:54.000Z",
+    "last_crawled_at": "2026-12-08T03:20:58.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Anderdingus",
     "profile_banner": "alliancebanner1"
    }
@@ -8372,7 +8372,7 @@
     "achievement_points": 25105,
     "region": "us",
     "realm": "Dalaran",
-    "last_crawled_at": "2026-11-25T19:49:33.000Z",
+    "last_crawled_at": "2026-12-08T03:20:59.000Z",
     "profile_url": "https://raiderio.com/characters/us/dalaran/Erinari",
     "profile_banner": "alliancebanner1"
    }
@@ -8480,7 +8480,7 @@
     "achievement_points": 23225,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-06T17:05:02.000Z",
+    "last_crawled_at": "2026-12-08T03:20:57.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Lockjom",
     "profile_banner": "alliancebanner1"
    }
@@ -8513,10 +8513,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 9020,
+    "achievement_points": 9045,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-01T05:34:44.000Z",
+    "last_crawled_at": "2026-12-07T23:31:03.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Kitmoonster",
     "profile_banner": "alliancebanner1"
    }
@@ -8606,7 +8606,7 @@
     "achievement_points": 29755,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-10T05:34:45.000Z",
+    "last_crawled_at": "2026-12-08T03:20:58.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Corncubine",
     "profile_banner": "hordebanner1"
    }
@@ -9308,7 +9308,7 @@
     "achievement_points": 49450,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-03T07:33:54.000Z",
+    "last_crawled_at": "2026-12-08T03:20:59.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Ishymaell",
     "profile_banner": "alliancebanner1"
    }
@@ -9524,7 +9524,7 @@
     "achievement_points": 27750,
     "region": "us",
     "realm": "Area 52",
-    "last_crawled_at": "2026-11-10T05:33:45.000Z",
+    "last_crawled_at": "2026-12-08T03:20:59.000Z",
     "profile_url": "https://raiderio.com/characters/us/area-52/Nightstotems",
     "profile_banner": "alliancebanner1"
    }
@@ -9542,7 +9542,7 @@
     "achievement_points": 20700,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-02T00:40:49.000Z",
+    "last_crawled_at": "2026-12-08T03:20:58.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Shadouken",
     "profile_banner": "alliancebanner1"
    }
@@ -10079,10 +10079,10 @@
     "active_spec_role": "TANK",
     "gender": "female",
     "faction": "horde",
-    "achievement_points": 35760,
+    "achievement_points": 37070,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-10T05:33:44.000Z",
+    "last_crawled_at": "2026-12-08T03:20:59.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Aribelle",
     "profile_banner": "hordebanner1"
    }
@@ -10475,10 +10475,10 @@
     "active_spec_role": "DPS",
     "gender": "male",
     "faction": "alliance",
-    "achievement_points": 29775,
+    "achievement_points": 29795,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-10T05:33:46.000Z",
+    "last_crawled_at": "2026-12-08T03:20:57.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Slicedapples",
     "profile_banner": "alliancebanner1"
    }
@@ -10550,7 +10550,7 @@
     "achievement_points": 23685,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-10T05:33:45.000Z",
+    "last_crawled_at": "2026-12-08T03:21:00.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Ghamma",
     "profile_banner": "alliancebanner1"
    }
@@ -11126,7 +11126,7 @@
     "achievement_points": 29795,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-07T18:46:01.000Z",
+    "last_crawled_at": "2026-12-08T03:20:59.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Goldenapples",
     "profile_banner": "alliancebanner1"
    }
@@ -11159,10 +11159,10 @@
     "active_spec_role": "DPS",
     "gender": "male",
     "faction": "alliance",
-    "achievement_points": 31810,
+    "achievement_points": 31830,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-06T20:09:56.000Z",
+    "last_crawled_at": "2026-12-08T16:17:36.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Lavapaladin",
     "profile_banner": "alliancebanner1"
    }
@@ -11234,7 +11234,7 @@
     "achievement_points": 22750,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-04T06:13:03.000Z",
+    "last_crawled_at": "2026-12-08T03:20:57.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Xsteeldruid",
     "profile_banner": "alliancebanner1"
    }
@@ -11432,7 +11432,7 @@
     "achievement_points": 15565,
     "region": "us",
     "realm": "Sargeras",
-    "last_crawled_at": "2026-11-10T05:33:44.000Z",
+    "last_crawled_at": "2026-12-08T03:20:58.000Z",
     "profile_url": "https://raiderio.com/characters/us/sargeras/Kilgarr",
     "profile_banner": "alliancebanner1"
    }
@@ -11594,7 +11594,7 @@
     "achievement_points": 37230,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-11-27T00:23:43.000Z",
+    "last_crawled_at": "2026-12-08T03:20:59.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Azir\u00e1",
     "profile_banner": "alliancebanner1"
    }
@@ -11684,7 +11684,7 @@
     "achievement_points": 24320,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-28T07:01:46.000Z",
+    "last_crawled_at": "2026-12-08T03:20:59.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Sabryelle",
     "profile_banner": "alliancebanner1"
    }
@@ -11699,10 +11699,10 @@
     "active_spec_role": "HEALING",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 37185,
+    "achievement_points": 37235,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-10-28T19:22:01.000Z",
+    "last_crawled_at": "2026-12-08T00:16:00.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Anadar",
     "profile_banner": "alliancebanner1"
    }
@@ -11918,7 +11918,7 @@
     "achievement_points": 23150,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-10T05:33:44.000Z",
+    "last_crawled_at": "2026-12-08T03:20:58.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Haranasty",
     "profile_banner": "alliancebanner1"
    }
@@ -11936,7 +11936,7 @@
     "achievement_points": 18625,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-24T05:34:31.000Z",
+    "last_crawled_at": "2026-12-08T03:20:58.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Markymogging",
     "profile_banner": "alliancebanner1"
    }
@@ -12530,7 +12530,7 @@
     "achievement_points": 47995,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-10T05:33:45.000Z",
+    "last_crawled_at": "2026-12-08T03:21:00.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Feralshaman",
     "profile_banner": "alliancebanner1"
    }
@@ -12692,7 +12692,7 @@
     "achievement_points": 2055,
     "region": "us",
     "realm": "Nazjatar",
-    "last_crawled_at": "2026-11-10T05:33:44.000Z",
+    "last_crawled_at": "2026-12-08T03:20:57.000Z",
     "profile_url": "https://raiderio.com/characters/us/nazjatar/Charlyne",
     "profile_banner": "alliancebanner1"
    }
@@ -12728,7 +12728,7 @@
     "achievement_points": 20560,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-02T21:46:52.000Z",
+    "last_crawled_at": "2026-12-08T03:20:58.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Staszia",
     "profile_banner": "alliancebanner1"
    }
@@ -12932,24 +12932,6 @@
    }
   },
   {
-   "rank": 5,
-   "character": {
-    "name": "Silvershot",
-    "race": "Night Elf",
-    "class": "Hunter",
-    "active_spec_name": "Marksmanship",
-    "active_spec_role": "DPS",
-    "gender": "male",
-    "faction": "alliance",
-    "achievement_points": 26665,
-    "region": "us",
-    "realm": "Lightbringer",
-    "last_crawled_at": "2026-10-26T05:59:56.000Z",
-    "profile_url": "https://raiderio.com/characters/us/lightbringer/Silvershot",
-    "profile_banner": "alliancebanner1"
-   }
-  },
-  {
    "rank": 1,
    "character": {
     "name": "Baninir",
@@ -12964,6 +12946,24 @@
     "realm": "Lightbringer",
     "last_crawled_at": "2026-11-17T07:38:21.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Baninir",
+    "profile_banner": "alliancebanner1"
+   }
+  },
+  {
+   "rank": 5,
+   "character": {
+    "name": "Shadowbane",
+    "race": "Night Elf",
+    "class": "Hunter",
+    "active_spec_name": "Marksmanship",
+    "active_spec_role": "DPS",
+    "gender": "male",
+    "faction": "alliance",
+    "achievement_points": 26725,
+    "region": "us",
+    "realm": "Lightbringer",
+    "last_crawled_at": "2026-12-08T03:31:59.000Z",
+    "profile_url": "https://raiderio.com/characters/us/lightbringer/Shadowbane",
     "profile_banner": "alliancebanner1"
    }
   }
