@@ -91,6 +91,23 @@
     "region": 0,
     "realm": 0
    }
+  },
+  "the-worldcore": {
+   "normal": {
+    "world": 0,
+    "region": 0,
+    "realm": 0
+   },
+   "heroic": {
+    "world": 0,
+    "region": 0,
+    "realm": 0
+   },
+   "mythic": {
+    "world": 0,
+    "region": 0,
+    "realm": 0
+   }
   }
  },
  "raid_progression": {
@@ -127,6 +144,13 @@
    "total_bosses": 8,
    "normal_bosses_killed": 8,
    "heroic_bosses_killed": 8,
+   "mythic_bosses_killed": 0
+  },
+  "the-worldcore": {
+   "summary": "0/8 N",
+   "total_bosses": 8,
+   "normal_bosses_killed": 0,
+   "heroic_bosses_killed": 0,
    "mythic_bosses_killed": 0
   }
  },
@@ -2088,7 +2112,7 @@
     "achievement_points": 34930,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-08T23:53:27.000Z",
+    "last_crawled_at": "2026-12-10T00:28:31.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/W\u00f2rgen",
     "profile_banner": "alliancebanner1"
    }
@@ -4314,14 +4338,14 @@
     "name": "Kez\u00ed",
     "race": "Night Elf",
     "class": "Druid",
-    "active_spec_name": "Restoration",
-    "active_spec_role": "HEALING",
+    "active_spec_name": "Balance",
+    "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 37230,
+    "achievement_points": 37235,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-07T23:44:11.000Z",
+    "last_crawled_at": "2026-12-10T09:10:35.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Kez\u00ed",
     "profile_banner": "alliancebanner18"
    }
@@ -4357,7 +4381,7 @@
     "achievement_points": 37235,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-08T10:24:16.000Z",
+    "last_crawled_at": "2026-12-09T22:22:29.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Annadar",
     "profile_banner": "alliancebanner18"
    }
@@ -4411,7 +4435,7 @@
     "achievement_points": 37235,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-08T03:20:59.000Z",
+    "last_crawled_at": "2026-12-10T08:24:38.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Aribelle",
     "profile_banner": "alliancebanner18"
    }
@@ -5798,7 +5822,7 @@
     "achievement_points": 20465,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-08T03:20:58.000Z",
+    "last_crawled_at": "2026-12-10T01:41:33.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Shinochu",
     "profile_banner": "alliancebanner1"
    }
@@ -7796,7 +7820,7 @@
     "achievement_points": 17275,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-08T03:20:58.000Z",
+    "last_crawled_at": "2026-12-10T00:28:31.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Anderdingus",
     "profile_banner": "alliancebanner1"
    }
@@ -8138,7 +8162,7 @@
     "achievement_points": 25105,
     "region": "us",
     "realm": "Dalaran",
-    "last_crawled_at": "2026-11-24T05:34:31.000Z",
+    "last_crawled_at": "2026-12-09T23:44:29.000Z",
     "profile_url": "https://raiderio.com/characters/us/dalaran/Eriness",
     "profile_banner": "alliancebanner1"
    }
@@ -9701,10 +9725,10 @@
     "active_spec_role": "HEALING",
     "gender": "female",
     "faction": "horde",
-    "achievement_points": 37065,
+    "achievement_points": 37070,
     "region": "us",
     "realm": "Wyrmrest Accord",
-    "last_crawled_at": "2026-12-07T09:44:56.000Z",
+    "last_crawled_at": "2026-12-10T10:01:41.000Z",
     "profile_url": "https://raiderio.com/characters/us/wyrmrest-accord/Ann\u00e1dar",
     "profile_banner": "hordebanner1"
    }
@@ -11591,10 +11615,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 37230,
+    "achievement_points": 37235,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-08T03:20:59.000Z",
+    "last_crawled_at": "2026-12-10T19:31:32.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Azir\u00e1",
     "profile_banner": "alliancebanner1"
    }
@@ -12584,7 +12608,7 @@
     "achievement_points": 27220,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-02T07:13:08.000Z",
+    "last_crawled_at": "2026-12-10T18:10:34.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Brimnith",
     "profile_banner": "alliancebanner1"
    }
