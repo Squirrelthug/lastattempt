@@ -453,10 +453,10 @@
     "active_spec_role": "DPS",
     "gender": "male",
     "faction": "horde",
-    "achievement_points": 26450,
+    "achievement_points": 26475,
     "region": "us",
     "realm": "Area 52",
-    "last_crawled_at": "2026-12-07T01:06:05.000Z",
+    "last_crawled_at": "2026-12-12T23:08:34.000Z",
     "profile_url": "https://raiderio.com/characters/us/area-52/Dlonzo",
     "profile_banner": "hordebanner1"
    }
@@ -1317,10 +1317,10 @@
     "active_spec_role": "HEALING",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 34535,
+    "achievement_points": 34625,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-10-29T08:54:09.000Z",
+    "last_crawled_at": "2026-12-13T10:40:45.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Earthwolf",
     "profile_banner": "alliancebanner1"
    }
@@ -2815,7 +2815,7 @@
     "achievement_points": 29740,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-09T04:49:31.000Z",
+    "last_crawled_at": "2026-12-13T21:33:34.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Cornfucius",
     "profile_banner": "alliancebanner4"
    }
@@ -3294,14 +3294,14 @@
     "name": "Silvaana",
     "race": "Human",
     "class": "Warrior",
-    "active_spec_name": "Arms",
-    "active_spec_role": "DPS",
+    "active_spec_name": "Protection",
+    "active_spec_role": "TANK",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 40250,
+    "achievement_points": 40370,
     "region": "us",
     "realm": "Thrall",
-    "last_crawled_at": "2026-10-22T05:26:35.000Z",
+    "last_crawled_at": "2026-12-12T23:15:53.000Z",
     "profile_url": "https://raiderio.com/characters/us/thrall/Silvaana",
     "profile_banner": "alliancebanner1"
    }
@@ -4342,10 +4342,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 37235,
+    "achievement_points": 37240,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-10T09:10:35.000Z",
+    "last_crawled_at": "2026-12-13T14:52:50.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Kez\u00ed",
     "profile_banner": "alliancebanner18"
    }
@@ -4378,10 +4378,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 37235,
+    "achievement_points": 37240,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-12T06:11:37.000Z",
+    "last_crawled_at": "2026-12-13T07:20:40.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Annadar",
     "profile_banner": "alliancebanner18"
    }
@@ -4432,10 +4432,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 37235,
+    "achievement_points": 37240,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-12T06:46:40.000Z",
+    "last_crawled_at": "2026-12-13T09:38:34.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Aribelle",
     "profile_banner": "alliancebanner18"
    }
@@ -4861,14 +4861,14 @@
     "name": "Gealtachta",
     "race": "Night Elf",
     "class": "Druid",
-    "active_spec_name": "Guardian",
-    "active_spec_role": "TANK",
+    "active_spec_name": "Feral",
+    "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
     "achievement_points": 26335,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-12T04:40:43.000Z",
+    "last_crawled_at": "2026-12-12T23:55:42.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Gealtachta",
     "profile_banner": "alliancebanner18"
    }
@@ -5117,10 +5117,10 @@
     "active_spec_role": "TANK",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 37230,
+    "achievement_points": 37240,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-09T19:21:38.000Z",
+    "last_crawled_at": "2026-12-13T10:37:47.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Rosal\u00ed",
     "profile_banner": "alliancebanner1"
    }
@@ -5822,7 +5822,7 @@
     "achievement_points": 20465,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-10T01:41:33.000Z",
+    "last_crawled_at": "2026-12-13T05:58:42.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Shinochu",
     "profile_banner": "alliancebanner1"
    }
@@ -9109,14 +9109,14 @@
     "name": "Fathernaric",
     "race": "Human",
     "class": "Priest",
-    "active_spec_name": "Holy",
+    "active_spec_name": "Discipline",
     "active_spec_role": "HEALING",
     "gender": "male",
     "faction": "alliance",
     "achievement_points": 27220,
     "region": "us",
     "realm": "Moon Guard",
-    "last_crawled_at": "2026-11-06T19:17:35.000Z",
+    "last_crawled_at": "2026-12-13T01:16:38.000Z",
     "profile_url": "https://raiderio.com/characters/us/moon-guard/Fathernaric",
     "profile_banner": "alliancebanner1"
    }
@@ -9473,10 +9473,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 16980,
+    "achievement_points": 17275,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-10-22T05:25:47.000Z",
+    "last_crawled_at": "2026-12-13T10:40:45.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Skrunglygunk",
     "profile_banner": "alliancebanner1"
    }
@@ -9725,10 +9725,10 @@
     "active_spec_role": "HEALING",
     "gender": "female",
     "faction": "horde",
-    "achievement_points": 37070,
+    "achievement_points": 37075,
     "region": "us",
     "realm": "Wyrmrest Accord",
-    "last_crawled_at": "2026-12-10T10:01:41.000Z",
+    "last_crawled_at": "2026-12-13T15:34:42.000Z",
     "profile_url": "https://raiderio.com/characters/us/wyrmrest-accord/Ann\u00e1dar",
     "profile_banner": "hordebanner1"
    }
@@ -10157,10 +10157,10 @@
     "active_spec_role": "HEALING",
     "gender": "female",
     "faction": "horde",
-    "achievement_points": 34405,
+    "achievement_points": 34415,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-02T21:25:11.000Z",
+    "last_crawled_at": "2026-12-13T15:24:45.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Peachpi",
     "profile_banner": "hordebanner1"
    }
@@ -10934,7 +10934,7 @@
     "achievement_points": 10810,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-02T19:39:51.000Z",
+    "last_crawled_at": "2026-12-13T04:46:35.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Olrox",
     "profile_banner": "alliancebanner1"
    }
@@ -11150,7 +11150,7 @@
     "achievement_points": 29795,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-08T03:20:59.000Z",
+    "last_crawled_at": "2026-12-13T07:48:38.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Goldenapples",
     "profile_banner": "alliancebanner1"
    }
@@ -11615,10 +11615,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 37235,
+    "achievement_points": 37240,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-10T19:31:32.000Z",
+    "last_crawled_at": "2026-12-12T23:10:47.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Azir\u00e1",
     "profile_banner": "alliancebanner1"
    }
