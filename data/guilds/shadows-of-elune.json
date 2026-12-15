@@ -2419,7 +2419,7 @@
     "achievement_points": 49185,
     "region": "us",
     "realm": "Proudmoore",
-    "last_crawled_at": "2026-12-09T19:21:39.000Z",
+    "last_crawled_at": "2026-12-14T13:38:38.000Z",
     "profile_url": "https://raiderio.com/characters/us/proudmoore/Humviy",
     "profile_banner": "alliancebanner1"
    }
@@ -3172,10 +3172,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 31635,
+    "achievement_points": 32020,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-10-22T05:25:44.000Z",
+    "last_crawled_at": "2026-12-14T09:17:39.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Eibbor",
     "profile_banner": "alliancebanner1"
    }
@@ -3294,14 +3294,14 @@
     "name": "Silvaana",
     "race": "Human",
     "class": "Warrior",
-    "active_spec_name": "Protection",
-    "active_spec_role": "TANK",
+    "active_spec_name": "Arms",
+    "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 40370,
+    "achievement_points": 40380,
     "region": "us",
     "realm": "Thrall",
-    "last_crawled_at": "2026-12-12T23:15:53.000Z",
+    "last_crawled_at": "2026-12-14T06:31:43.000Z",
     "profile_url": "https://raiderio.com/characters/us/thrall/Silvaana",
     "profile_banner": "alliancebanner1"
    }
@@ -4381,7 +4381,7 @@
     "achievement_points": 37240,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-13T07:20:40.000Z",
+    "last_crawled_at": "2026-12-14T20:16:37.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Annadar",
     "profile_banner": "alliancebanner18"
    }
@@ -4435,7 +4435,7 @@
     "achievement_points": 37240,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-13T09:38:34.000Z",
+    "last_crawled_at": "2026-12-14T23:01:42.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Aribelle",
     "profile_banner": "alliancebanner18"
    }
@@ -5120,7 +5120,7 @@
     "achievement_points": 37240,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-13T10:37:47.000Z",
+    "last_crawled_at": "2026-12-14T21:19:37.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Rosal\u00ed",
     "profile_banner": "alliancebanner1"
    }
@@ -8825,10 +8825,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 17610,
+    "achievement_points": 17620,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-09T01:50:40.000Z",
+    "last_crawled_at": "2026-12-14T18:58:46.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Warpone",
     "profile_banner": "alliancebanner1"
    }
@@ -11618,7 +11618,7 @@
     "achievement_points": 37240,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-12T23:10:47.000Z",
+    "last_crawled_at": "2026-12-14T09:51:36.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Azir\u00e1",
     "profile_banner": "alliancebanner1"
    }
@@ -11723,10 +11723,10 @@
     "active_spec_role": "HEALING",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 37235,
+    "achievement_points": 37240,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-08T00:16:00.000Z",
+    "last_crawled_at": "2026-12-14T13:20:42.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Anadar",
     "profile_banner": "alliancebanner1"
    }
