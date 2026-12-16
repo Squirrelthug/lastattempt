@@ -36,9 +36,26 @@
     "realm": 48
    },
    "mythic": {
-    "world": 7881,
+    "world": 7882,
     "region": 2869,
     "realm": 20
+   }
+  },
+  "the-gearhold": {
+   "normal": {
+    "world": 0,
+    "region": 0,
+    "realm": 0
+   },
+   "heroic": {
+    "world": 0,
+    "region": 0,
+    "realm": 0
+   },
+   "mythic": {
+    "world": 0,
+    "region": 0,
+    "realm": 0
    }
   },
   "the-tidebound-grotto": {
@@ -123,6 +140,13 @@
    "total_bosses": 1,
    "normal_bosses_killed": 0,
    "heroic_bosses_killed": 1,
+   "mythic_bosses_killed": 0
+  },
+  "the-gearhold": {
+   "summary": "0/1 N",
+   "total_bosses": 1,
+   "normal_bosses_killed": 0,
+   "heroic_bosses_killed": 0,
    "mythic_bosses_killed": 0
   },
   "the-tidebound-grotto": {
@@ -1281,10 +1305,10 @@
     "active_spec_role": "DPS",
     "gender": "male",
     "faction": "horde",
-    "achievement_points": 22585,
+    "achievement_points": 22615,
     "region": "us",
     "realm": "Galakrond",
-    "last_crawled_at": "2026-12-11T10:26:42.000Z",
+    "last_crawled_at": "2026-12-16T08:14:40.000Z",
     "profile_url": "https://raiderio.com/characters/us/galakrond/Salenias",
     "profile_banner": "hordebanner1"
    }
@@ -1965,10 +1989,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "horde",
-    "achievement_points": 45875,
+    "achievement_points": 45915,
     "region": "us",
     "realm": "Eredar",
-    "last_crawled_at": "2026-12-15T03:21:40.000Z",
+    "last_crawled_at": "2026-12-16T16:38:56.000Z",
     "profile_url": "https://raiderio.com/characters/us/eredar/Space",
     "profile_banner": "classbanner_death-knight1"
    }
@@ -4342,10 +4366,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 37240,
+    "achievement_points": 37245,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-15T08:02:49.000Z",
+    "last_crawled_at": "2026-12-16T12:06:51.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Kez\u00ed",
     "profile_banner": "alliancebanner18"
    }
@@ -4381,7 +4405,7 @@
     "achievement_points": 37240,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-15T03:21:39.000Z",
+    "last_crawled_at": "2026-12-16T08:21:45.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Annadar",
     "profile_banner": "alliancebanner18"
    }
@@ -4435,7 +4459,7 @@
     "achievement_points": 37240,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-15T03:21:41.000Z",
+    "last_crawled_at": "2026-12-16T10:07:41.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Aribelle",
     "profile_banner": "alliancebanner18"
    }
@@ -4861,14 +4885,14 @@
     "name": "Gealtachta",
     "race": "Night Elf",
     "class": "Druid",
-    "active_spec_name": "Feral",
-    "active_spec_role": "DPS",
+    "active_spec_name": "Guardian",
+    "active_spec_role": "TANK",
     "gender": "female",
     "faction": "alliance",
     "achievement_points": 26335,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-15T03:21:41.000Z",
+    "last_crawled_at": "2026-12-16T08:29:52.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Gealtachta",
     "profile_banner": "alliancebanner18"
    }
@@ -8501,10 +8525,10 @@
     "active_spec_role": "DPS",
     "gender": "male",
     "faction": "alliance",
-    "achievement_points": 23225,
+    "achievement_points": 23245,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-15T02:28:37.000Z",
+    "last_crawled_at": "2026-12-16T08:33:43.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Lockjom",
     "profile_banner": "alliancebanner1"
    }
@@ -10949,10 +10973,10 @@
     "active_spec_role": "DPS",
     "gender": "male",
     "faction": "alliance",
-    "achievement_points": 10810,
+    "achievement_points": 10815,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-13T04:46:35.000Z",
+    "last_crawled_at": "2026-12-16T09:46:55.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Olrox",
     "profile_banner": "alliancebanner1"
    }
@@ -11636,7 +11660,7 @@
     "achievement_points": 37240,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-15T03:21:39.000Z",
+    "last_crawled_at": "2026-12-16T08:27:39.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Azir\u00e1",
     "profile_banner": "alliancebanner1"
    }
@@ -11741,10 +11765,10 @@
     "active_spec_role": "HEALING",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 37240,
+    "achievement_points": 37245,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-15T03:21:42.000Z",
+    "last_crawled_at": "2026-12-16T12:11:40.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Anadar",
     "profile_banner": "alliancebanner1"
    }
@@ -12065,10 +12089,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 17275,
+    "achievement_points": 17285,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-24T05:34:34.000Z",
+    "last_crawled_at": "2026-12-16T02:30:50.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Wusty",
     "profile_banner": "alliancebanner1"
    }
