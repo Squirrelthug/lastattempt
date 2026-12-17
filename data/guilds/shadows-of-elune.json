@@ -99,7 +99,7 @@
     "realm": 3
    },
    "heroic": {
-    "world": 9004,
+    "world": 9005,
     "region": 2937,
     "realm": 23
    },
@@ -1971,10 +1971,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "horde",
-    "achievement_points": 45915,
+    "achievement_points": 45925,
     "region": "us",
     "realm": "Eredar",
-    "last_crawled_at": "2026-12-16T16:38:56.000Z",
+    "last_crawled_at": "2026-12-17T17:47:44.000Z",
     "profile_url": "https://raiderio.com/characters/us/eredar/Space",
     "profile_banner": "classbanner_death-knight1"
    }
@@ -2386,10 +2386,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 21430,
+    "achievement_points": 21460,
     "region": "us",
     "realm": "Proudmoore",
-    "last_crawled_at": "2026-12-16T00:46:50.000Z",
+    "last_crawled_at": "2026-12-17T22:03:47.000Z",
     "profile_url": "https://raiderio.com/characters/us/proudmoore/Sweetbottomm",
     "profile_banner": "classbanner_priest1"
    }
@@ -4384,10 +4384,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 37240,
+    "achievement_points": 37245,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-16T08:21:45.000Z",
+    "last_crawled_at": "2026-12-17T17:56:48.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Annadar",
     "profile_banner": "alliancebanner18"
    }
@@ -5144,7 +5144,7 @@
     "achievement_points": 41340,
     "region": "us",
     "realm": "Lothar",
-    "last_crawled_at": "2026-12-15T13:51:39.000Z",
+    "last_crawled_at": "2026-12-17T13:23:42.000Z",
     "profile_url": "https://raiderio.com/characters/us/lothar/Mobius",
     "profile_banner": "alliancebanner1"
    }
@@ -5198,7 +5198,7 @@
     "achievement_points": 30995,
     "region": "us",
     "realm": "Mok'Nathal",
-    "last_crawled_at": "2026-12-09T19:14:45.000Z",
+    "last_crawled_at": "2026-12-17T14:45:54.000Z",
     "profile_url": "https://raiderio.com/characters/us/moknathal/Agithon",
     "profile_banner": "alliancebanner1"
    }
@@ -9065,10 +9065,10 @@
     "active_spec_role": "TANK",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 27170,
+    "achievement_points": 27220,
     "region": "us",
     "realm": "Moon Guard",
-    "last_crawled_at": "2026-10-22T05:25:46.000Z",
+    "last_crawled_at": "2026-12-17T20:55:49.000Z",
     "profile_url": "https://raiderio.com/characters/us/moon-guard/Brimnithh",
     "profile_banner": "alliancebanner1"
    }
@@ -9752,7 +9752,7 @@
     "achievement_points": 37075,
     "region": "us",
     "realm": "Wyrmrest Accord",
-    "last_crawled_at": "2026-12-13T15:34:42.000Z",
+    "last_crawled_at": "2026-12-17T20:37:43.000Z",
     "profile_url": "https://raiderio.com/characters/us/wyrmrest-accord/Ann\u00e1dar",
     "profile_banner": "hordebanner1"
    }
@@ -10037,10 +10037,10 @@
     "active_spec_role": "DPS",
     "gender": "male",
     "faction": "horde",
-    "achievement_points": 29745,
+    "achievement_points": 29765,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-02T04:21:48.000Z",
+    "last_crawled_at": "2026-12-17T15:04:41.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Corntezuma",
     "profile_banner": "hordebanner1"
    }
@@ -11639,10 +11639,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 37240,
+    "achievement_points": 37245,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-16T08:27:39.000Z",
+    "last_crawled_at": "2026-12-17T19:44:43.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Azir\u00e1",
     "profile_banner": "alliancebanner1"
    }
@@ -12614,7 +12614,7 @@
     "achievement_points": 27220,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-15T03:21:40.000Z",
+    "last_crawled_at": "2026-12-17T19:00:45.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Brimnith",
     "profile_banner": "alliancebanner1"
    }
