@@ -97,6 +97,34 @@
    ]
   },
   {
+   "id": 17305,
+   "slug": "the-gearhold",
+   "name": "The Gearhold",
+   "short_name": "GH",
+   "icon": "8471828",
+   "starts": {
+    "us": "2027-02-23T15:00:00Z",
+    "eu": "2027-02-24T04:00:00Z",
+    "tw": "2027-02-24T23:00:00Z",
+    "kr": "2027-02-24T23:00:00Z",
+    "cn": "2027-02-24T23:00:00Z"
+   },
+   "ends": {
+    "us": "2030-01-01T00:00:00Z",
+    "eu": "2030-01-01T00:00:00Z",
+    "tw": "2030-01-01T00:00:00Z",
+    "kr": "2030-01-01T00:00:00Z",
+    "cn": "2030-01-01T00:00:00Z"
+   },
+   "encounters": [
+    {
+     "id": 197198,
+     "slug": "noctinaxx",
+     "name": "Noctinaxx"
+    }
+   ]
+  },
+  {
    "id": 16671,
    "slug": "the-tidebound-grotto",
    "name": "The Tidebound Grotto",
