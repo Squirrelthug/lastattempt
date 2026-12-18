@@ -318,7 +318,7 @@
     "achievement_points": 26335,
     "region": "us",
     "realm": "Bladefist",
-    "last_crawled_at": "2026-10-22T05:25:37.000Z",
+    "last_crawled_at": "2026-12-18T04:01:48.000Z",
     "profile_url": "https://raiderio.com/characters/us/bladefist/Arcdemon",
     "profile_banner": "hordebanner1"
    }
@@ -1305,10 +1305,10 @@
     "active_spec_role": "DPS",
     "gender": "male",
     "faction": "horde",
-    "achievement_points": 22615,
+    "achievement_points": 22645,
     "region": "us",
     "realm": "Galakrond",
-    "last_crawled_at": "2026-12-16T08:14:40.000Z",
+    "last_crawled_at": "2026-12-18T01:53:44.000Z",
     "profile_url": "https://raiderio.com/characters/us/galakrond/Salenias",
     "profile_banner": "hordebanner1"
    }
@@ -4351,7 +4351,7 @@
     "achievement_points": 37245,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-16T12:06:51.000Z",
+    "last_crawled_at": "2026-12-17T23:14:40.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Kez\u00ed",
     "profile_banner": "alliancebanner18"
    }
@@ -4441,7 +4441,7 @@
     "achievement_points": 37245,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-17T12:09:42.000Z",
+    "last_crawled_at": "2026-12-18T06:38:54.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Aribelle",
     "profile_banner": "alliancebanner18"
    }
@@ -4867,14 +4867,14 @@
     "name": "Gealtachta",
     "race": "Night Elf",
     "class": "Druid",
-    "active_spec_name": "Guardian",
-    "active_spec_role": "TANK",
+    "active_spec_name": "Feral",
+    "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
     "achievement_points": 26335,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-17T03:00:42.000Z",
+    "last_crawled_at": "2026-12-18T00:43:48.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Gealtachta",
     "profile_banner": "alliancebanner18"
    }
@@ -5627,10 +5627,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "horde",
-    "achievement_points": 20635,
+    "achievement_points": 20720,
     "region": "us",
     "realm": "Tichondrius",
-    "last_crawled_at": "2026-12-08T03:20:59.000Z",
+    "last_crawled_at": "2026-12-18T01:57:51.000Z",
     "profile_url": "https://raiderio.com/characters/us/tichondrius/Staszia",
     "profile_banner": "hordebanner1"
    }
@@ -6170,7 +6170,7 @@
     "achievement_points": 52300,
     "region": "us",
     "realm": "Stormrage",
-    "last_crawled_at": "2026-12-15T03:21:42.000Z",
+    "last_crawled_at": "2026-12-18T04:37:55.000Z",
     "profile_url": "https://raiderio.com/characters/us/stormrage/Farne",
     "profile_banner": "alliancebanner1"
    }
@@ -9572,7 +9572,7 @@
     "achievement_points": 27775,
     "region": "us",
     "realm": "Area 52",
-    "last_crawled_at": "2026-12-16T19:38:48.000Z",
+    "last_crawled_at": "2026-12-18T05:46:42.000Z",
     "profile_url": "https://raiderio.com/characters/us/area-52/Nightstotems",
     "profile_banner": "alliancebanner1"
    }
@@ -12416,7 +12416,7 @@
     "achievement_points": 20405,
     "region": "us",
     "realm": "Moon Guard",
-    "last_crawled_at": "2026-12-15T03:21:39.000Z",
+    "last_crawled_at": "2026-12-18T04:40:49.000Z",
     "profile_url": "https://raiderio.com/characters/us/moon-guard/Ixloatel",
     "profile_banner": "alliancebanner1"
    }
