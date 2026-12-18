@@ -36,7 +36,7 @@
     "realm": 48
    },
    "mythic": {
-    "world": 7882,
+    "world": 7883,
     "region": 2869,
     "realm": 20
    }
@@ -480,7 +480,7 @@
     "achievement_points": 26475,
     "region": "us",
     "realm": "Area 52",
-    "last_crawled_at": "2026-12-12T23:08:34.000Z",
+    "last_crawled_at": "2026-12-18T19:34:50.000Z",
     "profile_url": "https://raiderio.com/characters/us/area-52/Dlonzo",
     "profile_banner": "hordebanner1"
    }
@@ -4387,7 +4387,7 @@
     "achievement_points": 37245,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-17T17:56:48.000Z",
+    "last_crawled_at": "2026-12-18T18:01:47.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Annadar",
     "profile_banner": "alliancebanner18"
    }
@@ -5123,10 +5123,10 @@
     "active_spec_role": "TANK",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 37240,
+    "achievement_points": 37245,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-17T08:56:47.000Z",
+    "last_crawled_at": "2026-12-18T19:42:44.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Rosal\u00ed",
     "profile_banner": "alliancebanner1"
    }
@@ -9140,7 +9140,7 @@
     "achievement_points": 27220,
     "region": "us",
     "realm": "Moon Guard",
-    "last_crawled_at": "2026-12-15T03:21:41.000Z",
+    "last_crawled_at": "2026-12-18T19:28:49.000Z",
     "profile_url": "https://raiderio.com/characters/us/moon-guard/Fathernaric",
     "profile_banner": "alliancebanner1"
    }
