@@ -1971,10 +1971,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "horde",
-    "achievement_points": 45925,
+    "achievement_points": 45935,
     "region": "us",
     "realm": "Eredar",
-    "last_crawled_at": "2026-12-17T17:47:44.000Z",
+    "last_crawled_at": "2026-12-19T16:31:57.000Z",
     "profile_url": "https://raiderio.com/characters/us/eredar/Space",
     "profile_banner": "classbanner_death-knight1"
    }
@@ -2425,7 +2425,7 @@
     "achievement_points": 49185,
     "region": "us",
     "realm": "Proudmoore",
-    "last_crawled_at": "2026-12-15T03:21:41.000Z",
+    "last_crawled_at": "2026-12-19T12:59:44.000Z",
     "profile_url": "https://raiderio.com/characters/us/proudmoore/Humviy",
     "profile_banner": "alliancebanner1"
    }
@@ -4387,7 +4387,7 @@
     "achievement_points": 37245,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-18T18:01:47.000Z",
+    "last_crawled_at": "2026-12-19T21:19:43.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Annadar",
     "profile_banner": "alliancebanner18"
    }
@@ -8543,10 +8543,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 9045,
+    "achievement_points": 9080,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-15T03:21:38.000Z",
+    "last_crawled_at": "2026-12-19T14:24:56.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Kitmoonster",
     "profile_banner": "alliancebanner1"
    }
@@ -12758,7 +12758,7 @@
     "achievement_points": 20560,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-19T07:10:44.000Z",
+    "last_crawled_at": "2026-12-19T13:08:44.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Staszia",
     "profile_banner": "alliancebanner1"
    }
