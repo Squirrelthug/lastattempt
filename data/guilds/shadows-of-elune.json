@@ -2115,10 +2115,10 @@
     "active_spec_role": "DPS",
     "gender": "male",
     "faction": "alliance",
-    "achievement_points": 34930,
+    "achievement_points": 34970,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-15T22:44:43.000Z",
+    "last_crawled_at": "2026-12-20T17:37:53.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/W\u00f2rgen",
     "profile_banner": "alliancebanner1"
    }
@@ -2821,7 +2821,7 @@
     "achievement_points": 29740,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-17T02:15:52.000Z",
+    "last_crawled_at": "2026-12-20T16:24:48.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Cornfucius",
     "profile_banner": "alliancebanner4"
    }
@@ -10033,14 +10033,14 @@
     "name": "Corntezuma",
     "race": "Zandalari Troll",
     "class": "Druid",
-    "active_spec_name": "Feral",
-    "active_spec_role": "DPS",
+    "active_spec_name": "Restoration",
+    "active_spec_role": "HEALING",
     "gender": "male",
     "faction": "horde",
     "achievement_points": 29765,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-17T15:04:41.000Z",
+    "last_crawled_at": "2026-12-20T19:14:46.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Corntezuma",
     "profile_banner": "hordebanner1"
    }
@@ -12215,10 +12215,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 18660,
+    "achievement_points": 18690,
     "region": "us",
     "realm": "Zul'jin",
-    "last_crawled_at": "2026-12-16T19:28:48.000Z",
+    "last_crawled_at": "2026-12-20T16:14:55.000Z",
     "profile_url": "https://raiderio.com/characters/us/zuljin/Raelock",
     "profile_banner": "alliancebanner1"
    }
@@ -12614,7 +12614,7 @@
     "achievement_points": 27220,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-17T19:00:45.000Z",
+    "last_crawled_at": "2026-12-20T20:47:57.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Brimnith",
     "profile_banner": "alliancebanner1"
    }
