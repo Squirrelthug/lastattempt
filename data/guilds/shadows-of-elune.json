@@ -516,7 +516,7 @@
     "achievement_points": 25255,
     "region": "us",
     "realm": "Dalaran",
-    "last_crawled_at": "2026-12-06T03:17:05.000Z",
+    "last_crawled_at": "2026-12-20T05:50:57.000Z",
     "profile_url": "https://raiderio.com/characters/us/dalaran/Hialoshi",
     "profile_banner": "alliancebanner1"
    }
@@ -1290,7 +1290,7 @@
     "achievement_points": 38900,
     "region": "us",
     "realm": "Bleeding Hollow",
-    "last_crawled_at": "2026-12-08T03:20:57.000Z",
+    "last_crawled_at": "2026-12-19T22:15:53.000Z",
     "profile_url": "https://raiderio.com/characters/us/bleeding-hollow/Halvo",
     "profile_banner": "hordebanner1"
    }
@@ -4351,7 +4351,7 @@
     "achievement_points": 37245,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-17T23:14:40.000Z",
+    "last_crawled_at": "2026-12-20T05:56:54.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Kez\u00ed",
     "profile_banner": "alliancebanner18"
    }
@@ -4441,7 +4441,7 @@
     "achievement_points": 37245,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-19T07:04:50.000Z",
+    "last_crawled_at": "2026-12-20T09:42:46.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Aribelle",
     "profile_banner": "alliancebanner18"
    }
@@ -5198,7 +5198,7 @@
     "achievement_points": 30995,
     "region": "us",
     "realm": "Mok'Nathal",
-    "last_crawled_at": "2026-12-17T14:45:54.000Z",
+    "last_crawled_at": "2026-12-20T03:52:45.000Z",
     "profile_url": "https://raiderio.com/characters/us/moknathal/Agithon",
     "profile_banner": "alliancebanner1"
    }
@@ -6883,14 +6883,14 @@
     "name": "Thalmaerix",
     "race": "Blood Elf",
     "class": "Paladin",
-    "active_spec_name": "Retribution",
-    "active_spec_role": "DPS",
+    "active_spec_name": "Protection",
+    "active_spec_role": "TANK",
     "gender": "female",
     "faction": "horde",
-    "achievement_points": 25180,
+    "achievement_points": 25190,
     "region": "us",
     "realm": "Tichondrius",
-    "last_crawled_at": "2026-12-08T03:20:59.000Z",
+    "last_crawled_at": "2026-12-20T10:21:46.000Z",
     "profile_url": "https://raiderio.com/characters/us/tichondrius/Thalmaerix",
     "profile_banner": "hordebanner1"
    }
@@ -7121,10 +7121,10 @@
     "active_spec_role": "DPS",
     "gender": "male",
     "faction": "horde",
-    "achievement_points": 20385,
+    "achievement_points": 20460,
     "region": "us",
     "realm": "Eredar",
-    "last_crawled_at": "2026-10-22T05:26:36.000Z",
+    "last_crawled_at": "2026-12-20T10:27:44.000Z",
     "profile_url": "https://raiderio.com/characters/us/eredar/Squirrelthug",
     "profile_banner": "hordebanner1"
    }
@@ -11642,7 +11642,7 @@
     "achievement_points": 37245,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-17T19:44:43.000Z",
+    "last_crawled_at": "2026-12-20T09:45:54.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Azir\u00e1",
     "profile_banner": "alliancebanner1"
    }
@@ -11750,7 +11750,7 @@
     "achievement_points": 37245,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-16T12:11:40.000Z",
+    "last_crawled_at": "2026-12-20T11:06:54.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Anadar",
     "profile_banner": "alliancebanner1"
    }
