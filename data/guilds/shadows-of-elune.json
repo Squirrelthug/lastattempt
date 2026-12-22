@@ -4351,7 +4351,7 @@
     "achievement_points": 37245,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-20T05:56:54.000Z",
+    "last_crawled_at": "2026-12-21T20:25:57.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Kez\u00ed",
     "profile_banner": "alliancebanner18"
    }
@@ -4387,7 +4387,7 @@
     "achievement_points": 37245,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-20T21:38:58.000Z",
+    "last_crawled_at": "2026-12-21T22:02:49.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Annadar",
     "profile_banner": "alliancebanner18"
    }
@@ -4441,7 +4441,7 @@
     "achievement_points": 37245,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-21T04:30:47.000Z",
+    "last_crawled_at": "2026-12-21T20:26:59.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Aribelle",
     "profile_banner": "alliancebanner18"
    }
@@ -4727,10 +4727,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 31990,
+    "achievement_points": 32015,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-12T16:12:35.000Z",
+    "last_crawled_at": "2026-12-21T15:47:46.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Arathemis",
     "profile_banner": "alliancebanner1"
    }
@@ -4867,14 +4867,14 @@
     "name": "Gealtachta",
     "race": "Night Elf",
     "class": "Druid",
-    "active_spec_name": "Guardian",
-    "active_spec_role": "TANK",
+    "active_spec_name": "Feral",
+    "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
     "achievement_points": 26335,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-21T13:40:04.000Z",
+    "last_crawled_at": "2026-12-21T23:25:47.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Gealtachta",
     "profile_banner": "alliancebanner18"
    }
@@ -5126,7 +5126,7 @@
     "achievement_points": 37245,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-18T19:42:44.000Z",
+    "last_crawled_at": "2026-12-21T21:31:50.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Rosal\u00ed",
     "profile_banner": "alliancebanner1"
    }
@@ -9788,7 +9788,7 @@
     "achievement_points": 12060,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-25T19:13:54.000Z",
+    "last_crawled_at": "2026-12-21T19:46:00.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Fythor",
     "profile_banner": "alliancebanner1"
    }
