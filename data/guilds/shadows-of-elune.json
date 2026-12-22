@@ -2118,7 +2118,7 @@
     "achievement_points": 34970,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-22T03:21:50.000Z",
+    "last_crawled_at": "2026-12-22T21:16:35.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/W\u00f2rgen",
     "profile_banner": "alliancebanner1"
    }
@@ -9565,14 +9565,14 @@
     "name": "Nightstotems",
     "race": "Dark Iron Dwarf",
     "class": "Shaman",
-    "active_spec_name": "Elemental",
-    "active_spec_role": "DPS",
+    "active_spec_name": "Restoration",
+    "active_spec_role": "HEALING",
     "gender": "male",
     "faction": "alliance",
     "achievement_points": 27775,
     "region": "us",
     "realm": "Area 52",
-    "last_crawled_at": "2026-12-18T05:46:42.000Z",
+    "last_crawled_at": "2026-12-22T21:07:41.000Z",
     "profile_url": "https://raiderio.com/characters/us/area-52/Nightstotems",
     "profile_banner": "alliancebanner1"
    }
