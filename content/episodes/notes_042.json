@@ -1,0 +1,674 @@
+{
+  "episode": "042",
+  "date": "2026-12-12",
+  "subtitle": "Secret Level, Raid Week and a Loot Rethink",
+  "logo": "../media/last_attempt_logo.png",
+  "intro": {
+    "heads_up": "Quick heads-up before we dive in: Blizzard's Forever raid loot update is due Monday, December 14, and Warrior tuning lands with maintenance on the 15th, so depending on when you're hearing this, both may already be live.",
+    "rundown": [
+      "Warcraft heading to Prime Video in Season 2 of Secret Level",
+      "a follow-up on Holly Longdale's new job: we have a title now, but not a scope",
+      "Forever's raids going live, and getting nerfed a day later",
+      "a raid loot rethink, and cheaper raid consumables",
+      "the last WoW: Forever Podcast of the year, on design philosophy",
+      "the Talebound UI wipe getting fixed by rolling everyone back",
+      "Astalor's Challenge for Season 3 Delves",
+      "and we'll close out the news with Battle.net turning 30"
+    ]
+  },
+  "items": [
+    {
+      "deck_only": true,
+      "title": "Last Attempt: A WoW Guildcast",
+      "tab": "Open",
+      "category": "Episode 042",
+      "synopsis": "",
+      "points": [],
+      "questions": [],
+      "sources": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_00_open.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Warcraft Is Coming to Secret Level",
+      "tab": "Secret Level",
+      "category": "Warcraft: Prime Video",
+      "synopsis": "Warcraft is one of the game worlds in Season 2 of Prime Video's Secret Level, coming summer 2027.",
+      "points": [
+        "revealed at The Game Awards on December 10, in a teaser full of game worlds",
+        "Xbox Wire: Halo and World of Warcraft both part of the next season of Prime Video's Secret Level",
+        "the trailer's own title card: \"Prime Original, Secret Level, New Season, Summer 2027\"",
+        "WoW's official account: \"Azeroth and other iconic game worlds come to life summer 2027\"",
+        {
+          "text": "Secret Level as an anthology of short animated episodes, one game world per episode",
+          "sub": "Season 1 came out on Prime Video in December 2024"
+        },
+        "what the trailer let us see: an orc's face by firelight, fangs, a blindfolded figure, a drawn bow",
+        "no story, characters, studio or episode title announced for the Warcraft episode yet",
+        "same night, same show: Fallout Season 3 dated for next summer"
+      ],
+      "questions": [
+        "If Warcraft only gets one short episode, which story should it tell?",
+        "Who do you think that blindfolded figure is?"
+      ],
+      "sources": [
+        {
+          "label": "Xbox Wire: New XBOX Announcements from The Game Awards 2026",
+          "url": "https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026/"
+        },
+        {
+          "label": "World of Warcraft on Bluesky: Secret Level Season 2 teaser",
+          "url": "https://bsky.app/profile/worldofwarcraft.blizzard.com/post/3n4eilpj6wr2a"
+        },
+        {
+          "label": "Warcraft Tavern: Warcraft is Coming to Amazon Prime's Secret Level (secondary)",
+          "url": "https://www.warcrafttavern.com/wow/news/warcraft-is-coming-to-amazon-primes-secret-level-anthology-series"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_02_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_03_quote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_04_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_05_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_06_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_07_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_08_bullets.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_09_questions.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Follow-Up: Holly Longdale's New Job Has a Title, Not a Scope",
+      "tab": "Holly Follow-Up",
+      "category": "Blizzard: Leadership",
+      "synopsis": "Last week I guessed Holly could end up running Blizzard's TV and film side; we now have her title, but still no details on what it covers.",
+      "points": [
+        "what I said on 041: Holly taking the helm of something like a Blizzard media arm, looking after the IPs in TV and movies",
+        "and I said it then: we don't know yet",
+        "the title, from Blizzard's November 30 post: \"Franchise Development & Strategic Ventures\"",
+        "part one: a dedicated team for Blizzard's legacy games, the original Warcraft, StarCraft and Diablo games plus Heroes of the Storm",
+        "part two, the \"ventures\": \"Bringing our worlds to more people\"",
+        {
+          "text": "Blizzard's own words for it: \"games, partnerships, and more\", working with teams \"across Blizzard and beyond\"",
+          "sub": "\"beyond\" there means teams outside Blizzard, not beyond games"
+        },
+        "TV, film and media never mentioned, and never ruled out",
+        "no source we found describing a strict role with a known scope",
+        {
+          "text": "Secret Level not credited to her group by Blizzard or Prime Video",
+          "sub": "Warcraft Tavern linked the two, but that's their read, not an announcement"
+        },
+        "so the media-arm idea stays a guess, and nothing so far rules it out; if a strict scope turns up, we'll say so"
+      ],
+      "questions": [
+        "What does \"strategic ventures\" sound like to you: TV and film, or something else?",
+        "If Holly's team did own Warcraft on screen, what would you want first?"
+      ],
+      "sources": [
+        {
+          "label": "Blizzard: A Note from Holly Longdale and Ion Hazzikostas",
+          "url": "https://worldofwarcraft.blizzard.com/news/24315284/a-note-from-holly-longdale-and-ion-hazzikostas"
+        },
+        {
+          "label": "Warcraft Tavern: Holly Longdale & Ion Hazzikostas Get New Roles (secondary)",
+          "url": "https://www.warcrafttavern.com/wow/news/holy-longdale-ion-hazzikostas-get-new-roles-at-blizzard/"
+        },
+        {
+          "label": "GamingBolt: Holly Longdale to Lead New Development Team (secondary)",
+          "url": "https://gamingbolt.com/world-of-warcraft-director-is-now-executive-producer-holly-longdale-to-lead-new-development-team"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_02_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_02_02_longquote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_02_03_compare.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_02_04_quote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_02_05_bullets.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_02_06_questions.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Forever Raids Are Live, and Nerfed a Day Later",
+      "tab": "Raids Live",
+      "category": "WoW: Forever, Raids",
+      "synopsis": "Barrow Deeps, Hyjal Summit and Onyxia's Lair opened December 9, and within 24 hours Blizzard cut boss health and damage across the board.",
+      "points": [
+        "all three raids opening at once on December 9: Barrow Deeps for 10, Hyjal Summit for 20, Onyxia's Lair for 40",
+        "Barrow Deeps with 8 bosses, Hyjal Summit with 13, Onyxia needing the Drakefire Amulet attunement",
+        "one-week lockouts, North America resetting Tuesdays at 7 am Pacific",
+        "Blizzard the next day: \"a lot of the early bosses in the raids simply do too much damage or have too much health\"",
+        "and \"the healing requirements are higher than we'd like\"",
+        "every enemy's melee damage down 25% in both Barrow Deeps and Hyjal Summit",
+        "boss health cut 10 to 20% on early and mid bosses, from Chillhowl and Elder Tangleclaw to Ancient of Decay",
+        {
+          "text": "the target: groups clearing UBRS, Strat, Scholo and Shaper's Terrace making \"appreciable progress\" on night one",
+          "sub": "the last few bosses in each raid are meant to stay the aspirational part"
+        },
+        "Hyjal's \"The Wild King Must Die\" handing out no rewards at first, with Blizzard granting them in a later hotfix"
+      ],
+      "questions": [
+        "Did either of us get in, and how far did we get?",
+        "A nerf the day after launch: good listening, or a sign the tuning wasn't ready?"
+      ],
+      "sources": [
+        {
+          "label": "Blizzard, World of Warcraft: Forever Raids Now Live!",
+          "url": "https://worldofwarcraft.blizzard.com/news/24320506/world-of-warcraft-forever-raids-now-live"
+        },
+        {
+          "label": "Blizzard forums: WoW Forever Raid Adjustments: December 10",
+          "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-adjustments-%E2%80%93-december-10/2446356/1"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_03_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_03_02_stats.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_03_03_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_03_04_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_03_05_longquote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_03_06_stats.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_03_07_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_03_08_questions.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Blizzard's Midnight Player Survey",
+      "tab": "Midnight Survey",
+      "category": "Midnight: Player Survey",
+      "synopsis": "Blizzard put a Midnight player survey in the Battle.net launcher, and its questions show what they're worried about: content pace, experimental modes like Talebound, and 12.1.7's buggy launch.",
+      "points": [
+        "featured in the Battle.net launcher: \"Please share your thoughts on World of Warcraft: Midnight with a quick player survey!\"",
+        "Templrivanho got it on December 10, the day after Forever's raids opened",
+        {
+          "text": "Blizzard calling Talebound \"experimental gameplay new to World of Warcraft\", right next to Plunderstorm",
+          "sub": "asking whether you find it appealing or unappealing, and why"
+        },
+        "asking how you feel about the rate new content has come out in Midnight, from \"Far Too Slowly\" to \"Far Too Quickly\"",
+        "pick \"too quickly\" and it asks why: the quality, the amount, or the gameplay that comes with it",
+        "asking how much bugs in 12.1.7's launch week hurt your experience, from \"Not At All\" to \"Severely\"",
+        "and a box to explain your answer about 12.1.7's bugs, the week of the UI wipe",
+        "a survey on pace and bugs, after a month where Blizzard went quiet on Midnight for Forever's launch"
+      ],
+      "questions": [
+        "Is Midnight's content coming too fast, too slow, or just right for you?",
+        "Templrivanho, what did you tell them about 12.1.7's launch week?"
+      ],
+      "sources": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_04_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_04_02_shot.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_04_03_shot.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_04_04_shot.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_04_05_shot.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_04_06_shot.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_04_07_bullets.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_04_08_questions.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "The Loot Wasn't Worth It: Raid Drops and Consumables Get Reworked",
+      "tab": "Loot Fix",
+      "category": "WoW: Forever, Loot and Economy",
+      "synopsis": "Players said raid loot was worse than their pre-raid gear, so Blizzard is reworking most drops on December 14, and it already made raid consumables cheaper.",
+      "points": [
+        "Blizzard seeing \"a great deal of feedback on the desirability and usefulness of the loot\"",
+        "drops getting reworked to fit players \"who have done a significant amount of pre-raid gearing\"",
+        "a majority of raid drops changing in a hotfix on Monday, December 14",
+        "first-half bosses getting more useful items, second-half bosses also getting \"modest increases to item-levels\"",
+        {
+          "text": "Blizzard's examples all from Hyjal Summit: Ancient of Decay, Vaelorian and Sylvestris Dusksong",
+          "sub": "the post doesn't label which tooltip is the old item and which is the new one"
+        },
+        "still holding the line: \"a long-term commitment to minimizing the increase of player power\"",
+        "consumables, December 11: every 30-minute stat Elixir now lasting an hour",
+        "Flask of the Titans down to 20 Gromsblood from 30, and the other flasks cut the same way",
+        "the Damaged Undermine Supply Crate from endgame dungeons now dropping far more raid herbs, plus Dark Rune and Death Lotus"
+      ],
+      "questions": [
+        "After 041's \"is BiS gone?\" talk, is this Blizzard admitting raid loot has to beat dungeon gear?",
+        "Did consumable costs keep either of us out of raids that first week?"
+      ],
+      "sources": [
+        {
+          "label": "Blizzard forums: WoW Forever Raid Items Update Incoming",
+          "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/2447823/1"
+        },
+        {
+          "label": "Blizzard forums: Adjustments to Consumables are Now Live: December 11",
+          "url": "https://us.forums.blizzard.com/en/wow/t/adjustments-to-consumables-are-now-live-december-11/2447585/1"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_02_longquote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_03_shot.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_04_shot.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_05_shot.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_06_shot.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_07_quote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_08_stats.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_09_questions.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Forever Podcast Episode 10: Design Philosophy",
+      "tab": "Forever Podcast",
+      "category": "WoW: Forever, Podcast",
+      "synopsis": "The last Forever Podcast of 2026, where the team admits a beta miss on player health and teases a level-60 zone for spring.",
+      "points": [
+        "Josh Corbett with Aggrend, Kris Zierhut, and Nora Mills on her first episode",
+        {
+          "text": "Kris: \"We raised creature health. We probably should have raised player health at the same time\"",
+          "sub": "creature health up 43% over Classic Era; PvP only tested \"up through level 30\" in beta"
+        },
+        "the stamina fix lifted straight from Burning Crusade, with resilience-style damage reduction \"in our back pocket\"",
+        "no dampening, because \"as much as possible, PvE and PvP have the same rules\"",
+        "Season of Discovery content \"all still in the game files\", with plans already scheduled to bring some of it back",
+        "bot gold farmers making 44% less gold per account than in Classic Era",
+        "the empty-looking LFG list was a bug: listings pulled from every ruleset, then filtered down to yours",
+        "Survival's melee weaving nerfed for being far ahead: \"I'm not designing melee weaving. I'm designing a melee hunter.\"",
+        {
+          "text": "next patch \"early 2027ish\": a level-60 outdoor zone, Hardcore as its own update, Druid and Shaman talent revisions",
+          "sub": "quotes from YouTube's auto-captions; name spellings may be off"
+        },
+        "no change yet to the Oceania day-night cycle"
+      ],
+      "questions": [
+        "Would you trade the Season of Discovery runes for a slower, steadier Forever?",
+        "A level-60 zone in the spirit of Blade's Edge: what do you want out there?"
+      ],
+      "sources": [
+        {
+          "label": "Blizzard, Watch the WoW: Forever Podcast, Design Philosophy and More",
+          "url": "https://worldofwarcraft.blizzard.com/news/24315649/watch-the-wow-forever-podcast-design-philosophy-and-more"
+        },
+        {
+          "label": "YouTube, Design Philosophy | Episode 10, The WoW: Forever Podcast",
+          "url": "https://www.youtube.com/watch?v=7ZpIqLlEYKw"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_06_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "youtube",
+          "id": "7ZpIqLlEYKw",
+          "caption": "Design Philosophy | Episode 10, The WoW: Forever Podcast",
+          "start": 0
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_06_02_longquote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_06_03_quote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_06_04_stats.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_06_05_quote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_06_06_bullets.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_06_07_questions.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "The Talebound UI Wipe, Fixed by Rolling Everyone Back",
+      "tab": "UI Restored",
+      "category": "Midnight: Live",
+      "synopsis": "Blizzard fixed last week's settings wipe by restoring everyone's keybinds, macros, Edit Mode and CVars from a backup taken before Echoes of the Worldcore.",
+      "points": [
+        "follow-up from 041: Talebound's launch bug overwriting some players' keybindings, macros, Edit Mode layouts and CVars",
+        "the fix: everyone rolled back to the last backup from before the Echoes of the Worldcore update",
+        "done in a short downtime on December 9, or December 10 in EU, Korea and Taiwan",
+        "most players needing to do nothing at all",
+        "changed your settings since Echoes? those changes rolled back too, unless you saved them first",
+        {
+          "text": "the way back: copy WoW's .old files from WTF\\Account and rename them",
+          "sub": "bindings-cache.old to bindings-cache.wtf, macros-cache.old to macros-cache.txt"
+        },
+        "Blizzard's warning: back up the whole WTF folder before your first login, and leave cache.md5 alone",
+        "last week Linxy said they were still digging into whether lost settings could come back; this is the answer"
+      ],
+      "questions": [
+        "Did the rollback bring your setup back, or wipe something you'd changed since?",
+        "Do you keep your own backup of your WTF folder?"
+      ],
+      "sources": [
+        {
+          "label": "Blizzard forums: Keybindings, Macros, CVars, and Edit Mode Settings Restoration Incoming: December 9",
+          "url": "https://us.forums.blizzard.com/en/wow/t/keybindings-macros-cvars-and-edit-mode-settings-restoration-incoming-%E2%80%93-december-9/2442908/1"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_07_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_07_02_bullets.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_07_03_timeline.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_07_04_compare.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_07_05_questions.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Astalor's Challenge: Harder Delves by Choice",
+      "tab": "Astalor",
+      "category": "Midnight: Season 3",
+      "synopsis": "Season 3's Delve Nemesis, Astalor, brings four optional challenges that make Tier 11 Delves harder for better rewards; it's on the PTR now.",
+      "points": [
+        "unlocked at Delve Journey Rank 5, in a Tier 11 Bountiful Delve, where an Image of Astalor appears",
+        "Echo of Predation: echoes that fixate on you and kill on contact",
+        "Anguish Incarnate: an extra Raging Coalesced Anguish you have to hunt down before you finish",
+        "One Life: no deaths allowed, and no extra lives",
+        {
+          "text": "Delver's Trial: item level capped at 324 for the run",
+          "sub": "the recommended item level for Tier 11 in Season 3 is 354"
+        },
+        "two challenges per run at first, all four once you hit Renown 8",
+        "rewards from the Anguished Reliquary, scaling with how many challenges you beat",
+        "weekly Heroic Agony Fragments: six make a random Hero 2/6 piece",
+        "\"Trial by Anguish\": four challenged Tier 11 Delves for a powerful ring, and the title Anguish Incarnate for doing all four at once"
+      ],
+      "questions": [
+        "Which challenge would you stack first?",
+        "Is this the solo endgame Delve fans wanted, or just a harder version of the same thing?"
+      ],
+      "sources": [
+        {
+          "label": "Blizzard: Take up Astalor's Challenge in Midnight Season 3 Delves",
+          "url": "https://worldofwarcraft.blizzard.com/news/24316737/take-up-astalors-challenge-in-midnight-season-3-delves"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_08_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_08_02_shot.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_08_03_bullets.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_08_04_shot.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_08_05_stats.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_08_06_questions.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Battle.net Turns 30: A Bundle and a Trip Through Your History",
+      "tab": "Battle.net 30",
+      "category": "Blizzard: Battle.net",
+      "synopsis": "For Battle.net's 30th anniversary there's a WoW Celebration Bundle in the shop, and a Timewalking page with your own stats that pays out a housing decor item.",
+      "points": [
+        "the World of Warcraft Celebration Bundle, available through January 5",
+        "two mounts: the Explorer's Dunetrekker and the Explorer's Jungle Hopper",
+        "two pets: Rikki and the Jade Tiger",
+        "the Renowned Explorer's Tabard, Rucksack and Attire transmog set",
+        "the price dropping for anything you already own",
+        "retail only: not in Classic or WoW: Forever",
+        {
+          "text": "the Timewalking page: personal stats from your Battle.net history",
+          "sub": "visit it for the Cuddly Sapphire Grrgle housing decor item"
+        },
+        "let's look at ours"
+      ],
+      "questions": [
+        "What's the oldest game on your Battle.net account?",
+        "Is a bundle the right way to mark 30 years, or should there have been a free gift?"
+      ],
+      "sources": [
+        {
+          "label": "Blizzard: Get the World of Warcraft Celebration Bundle",
+          "url": "https://worldofwarcraft.blizzard.com/news/24319209/get-the-world-of-warcraft-celebration-bundle"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_09_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_09_02_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_09_03_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_09_04_bullets.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_09_05_questions.png",
+          "caption": ""
+        }
+      ]
+    }
+  ]
+}
