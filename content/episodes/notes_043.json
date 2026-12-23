@@ -1,0 +1,724 @@
+{
+  "episode": "043",
+  "date": "2026-12-19",
+  "subtitle": "Slower Patches, Warcraft on TV and a Hardcore Date",
+  "logo": "../media/last_attempt_logo.png",
+  "intro": {
+    "heads_up": "Quick heads-up before we dive in: Sunwell testing on the Burning Crusade PTR closes Monday, December 21 at noon Pacific, so it may already be over by the time you hear this.",
+    "rundown": [
+      "Ion Hazzikostas ending the eight-week patch cycle, and Eclipse moving to February",
+      "the last call on Midnight Season 2 rewards",
+      "Omnium Folio buffs and a friendlier Talebound",
+      "Warcraft getting its own TV series",
+      "a launch date for Forever Hardcore",
+      "the Forever Podcast news we skipped last week",
+      "updates coming to Forever PvP gear",
+      "and we'll close out the news with the holidays and a faster Xbox app"
+    ]
+  },
+  "items": [
+    {
+      "deck_only": true,
+      "title": "Last Attempt: A WoW Guildcast",
+      "tab": "Open",
+      "category": "Episode 043",
+      "synopsis": "",
+      "points": [],
+      "questions": [],
+      "sources": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_00_open.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Ion Ends the Eight-Week Patch Cycle, and Eclipse Moves to February",
+      "tab": "Patch Cadence",
+      "category": "Midnight: Leadership",
+      "synopsis": "Ion Hazzikostas is giving Eclipse a few more weeks and dropping the fixed patch schedule, because quality has been paying for the pace.",
+      "points": [
+        {
+          "text": "last week we guessed we might not hear about a cadence change \"for another year or even more\"",
+          "sub": "it took two days"
+        },
+        "Eclipse, 12.2, moving from the end of January to mid-February: \"likely the 16th, subject to change\"",
+        "Ion: \"quantity and frequency of updates don't mean much if quality suffers for it, and too often we feel that it has\"",
+        {
+          "text": "the extra time not going into more content",
+          "sub": "\"it's to make sure we deliver the polished experience it deserves\""
+        },
+        "no new number to replace eight weeks: \"rather than being locked into a fixed cadence\", they'll work out the best rhythm",
+        {
+          "text": "the timeline: 17 patches since July 2024, usually seven to ten weeks apart",
+          "sub": "colors are our own rating of each patch's first two weeks"
+        },
+        "our worst four: 12.0.5, then 11.0.5, then 12.1.7 wiping UIs, then 11.0.2 losing guild bank items",
+        "11.0.5 was before our time, but the forums lit up, and in April a player called it \"just as bad, if not worse\" than 12.0.5",
+        "both of those had a ten-week gap, so extra time alone didn't save them",
+        "Templrivanho on episode 41: hoping they'd \"relax on this release cycle\". Nine days later Ion said it",
+        "still \"no interest in going back to long droughts\"",
+        "not long after Eclipse: the full reveal of The Last Titan, plus a close look at a major Forever update",
+        "me on 039: \"Longer patch cycles, Blizzard. You need to give your guys some more time.\""
+      ],
+      "questions": [
+        "What's the right gap between patches: ten weeks, twelve, or just when it's ready?",
+        "Is three extra weeks enough to change how Eclipse launches?"
+      ],
+      "sources": [
+        {
+          "label": "Blizzard: Eclipse and the Road Ahead for The Worldsoul Saga",
+          "url": "https://worldofwarcraft.blizzard.com/news/24317870/eclipse-and-the-road-ahead-for-the-worldsoul-saga"
+        },
+        {
+          "label": "Warcraft Wiki: Hotfix archive and patch dates",
+          "url": "https://warcraft.wiki.gg/wiki/Hotfixes"
+        },
+        {
+          "label": "MassivelyOP: Guild bank data loss, 11.0.2",
+          "url": "https://massivelyop.com/2024/09/23/world-of-warcraft-data-loss-fiasco-deletes-items-out-of-guild-banks-and-blizzard-cant-fully-restore-them/"
+        },
+        {
+          "label": "Kotaku: Blizzard apologizes for 12.0.5",
+          "url": "https://kotaku.com/blizzard-apologies-world-of-warcraft-buggy-patch-not-up-to-standards-2000690442"
+        },
+        {
+          "label": "PCGamesN: Ion on 12.0.5 and housing downtime",
+          "url": "https://www.pcgamesn.com/world-of-warcraft/patch-12-1-ion-hazzikostas-interview"
+        },
+        {
+          "label": "WoW forums: \"11.0.5 = Unacceptable\" (Oct 23, 2024)",
+          "url": "https://us.forums.blizzard.com/en/wow/t/1991319"
+        },
+        {
+          "label": "WoW forums: A Message Regarding the 12.0.5 Launch, player replies",
+          "url": "https://us.forums.blizzard.com/en/wow/t/2296736/293"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_02_longquote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_03_shot.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_04_patches.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_05_ranks.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_06_timeline.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_07_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_08_quote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_09_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_10_compare.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_11_longquote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_12_questions.png",
+          "caption": ""
+        }
+      ],
+      "slides_page": true
+    },
+    {
+      "title": "Last Call for Midnight Season 2",
+      "tab": "Season 2 Ending",
+      "category": "Midnight: Season 2",
+      "synopsis": "Season 2 goes away when Season 3 arrives, and Eclipse moving to February buys everyone a little more time to finish.",
+      "points": [
+        "raid: Ahead of the Curve and Cutting Edge for Ula'tek, both going away",
+        {
+          "text": "Venomous Abyss housing trophies, a 100% drop for everyone from Ula'tek",
+          "sub": "Argent on Raid Finder and Normal, plus Gleaming on Heroic and Aureate on Mythic"
+        },
+        "Mythic+ 2000 rating: Keystone Master and the Breath of Blight mount",
+        "Mythic+ 3000 rating: Keystone Legend and the Breath of Ruin mount",
+        "top 1% in your region: the Primeval Venomwing mount",
+        {
+          "text": "dungeon teleports for timing each Season 2 dungeon at +10 or higher",
+          "sub": "teleports come back only if that dungeon returns in a later season"
+        },
+        "PvP: 50 wins in 3v3 at Elite rank for the Venomous Gladiator's Goredrake",
+        "Delve, Labyrinth and Prey seasonal rewards on the list too",
+        "no exact end date in the post, just \"with Season 3 on the horizon\""
+      ],
+      "questions": [
+        "What's the one thing you still want to finish before Season 2 ends?",
+        "Does the Eclipse delay make you more likely to push, or to take a break?"
+      ],
+      "sources": [
+        {
+          "label": "Blizzard, Complete Your WoW: Midnight Season 2 Tasks Before Time Runs Out",
+          "url": "https://worldofwarcraft.blizzard.com/news/24315651/complete-your-wow-midnight-season-2-tasks-before-time-runs-out"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_02_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_02_02_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_02_03_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_02_04_stats.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_02_05_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_02_06_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_02_07_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_02_08_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_02_09_questions.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Midnight Hotfixes: Omnium Folio Buffs and a Friendlier Talebound",
+      "tab": "Hotfixes",
+      "category": "Midnight: Live",
+      "synopsis": "The Omnium Folio got a big power bump, and Talebound has been getting easier and clearer since launch.",
+      "points": [
+        "Omnium Folio damage and healing runes going up 200% on December 15",
+        "Rune of Empowerment's effect raised to 50%, from 20%",
+        {
+          "text": "Blizzard's reason: the jump in item level from Season 1 to Season 2 left the Folio behind",
+          "sub": "the base values didn't keep the power they expected in 12.1.7"
+        },
+        "Talebound on Normal, December 9: enemies losing 20% of their health and 33% of their damage",
+        "Tales of Valor coming 50% faster, so you can try more builds",
+        "spending an extra life in Talebound now giving the revived player four more potions",
+        "clearer boss visuals, like marked safe spots during Mobog Smash",
+        "Nightfallen reputation resets fixed, with Exalted restored",
+        "and the Shadowbound Storybook can no longer be ridden indoors"
+      ],
+      "questions": [
+        "Does an easier Normal mode get more people into Talebound?",
+        "Templrivanho, can you feel the Omnium Folio change on your warrior?"
+      ],
+      "sources": [
+        {
+          "label": "Blizzard, Hotfixes: December 15, 2026",
+          "url": "https://worldofwarcraft.blizzard.com/news/24315749/hotfixes-december-15-2026"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_03_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_03_02_stats.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_03_03_stats.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_03_04_bullets.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_03_05_questions.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Warcraft Is Getting a TV Series",
+      "tab": "Warcraft TV",
+      "category": "Warcraft: Television",
+      "synopsis": "Xbox and Skydance are making a Warcraft television series, with the team behind the Fallout show producing.",
+      "points": [
+        "announced December 18 alongside the first Halo feature film",
+        {
+          "text": "executive producers: Jonathan Nolan, Lisa Joy and Athena Wickham of Kilter Films",
+          "sub": "Windows Central: the team behind the Fallout TV show"
+        },
+        "Skydance calling it a \"premium Warcraft television series\"",
+        "and \"an all-new story from our universe\", so not a retelling",
+        "not announced: where it airs, when, who's in it, or live action versus animation",
+        "this one separate from Secret Level, the one-episode short we covered last week",
+        {
+          "text": "Xbox's film and TV side running through a division called XP, set up this summer",
+          "sub": "that's from Windows Central; it also covers merch and theme parks"
+        },
+        {
+          "text": "Holly's group not mentioned in the Xbox post",
+          "sub": "so my media-arm guess from 041 is still just a guess"
+        },
+        "same partnership: A Minecraft Movie Squared on July 23, 2027, and Call of Duty on June 30, 2028"
+      ],
+      "questions": [
+        "Live action or animated: which one gives Warcraft its best shot?",
+        "An all-new story: which era of Azeroth would you set it in?"
+      ],
+      "sources": [
+        {
+          "label": "Xbox Wire: Expanding the Worlds of Halo and Warcraft with Skydance",
+          "url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/"
+        },
+        {
+          "label": "Windows Central: Xbox's XP teams up with Skydance (secondary)",
+          "url": "https://www.windowscentral.com/gaming/xbox/xboxs-xp-is-partnering-with-skydance-for-warcraft-halo-cinematic-adaptations-our-goal-with-every-adaptation-and-expansion-is-to-help-our-franchises-reach-more-people-create-deeper-connections-with-players"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_04_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_04_02_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_04_03_longquote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_04_04_compare.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_04_05_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_04_06_timeline.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_04_07_questions.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Forever Hardcore Goes Live February 4",
+      "tab": "Hardcore",
+      "category": "WoW: Forever, Hardcore",
+      "synopsis": "The Forever Hardcore Ruleset has a date: February 4 at 3 pm Pacific, and it's on the PTR right now.",
+      "points": [
+        {
+          "text": "a correction from last week: we weren't sure if it was this month, January or February",
+          "sub": "it's February 4, about two weeks before Eclipse"
+        },
+        "death is permanent, but a dead character can transfer to another ruleset and resurrect there",
+        "no going back to Hardcore with that character once you move it",
+        "battlegrounds off, and PvP only if you type /pvp",
+        "Paladins losing the bubble hearth",
+        "dungeons on at least a 24-hour lockout below level 60",
+        {
+          "text": "Duel to the Death, or /makgora, where you have to type \"I Agree\"",
+          "sub": "wins stack up on your String of Ears"
+        },
+        "Self-Found mode: no mail, no Auction House, no trading, and no turning it back on once it's off",
+        "titles at 60: \"the Undying\", or \"the Lone Survivor\" for Self-Found",
+        "included with your subscription; the PTR is \"an early playtesting state\""
+      ],
+      "questions": [
+        "What class are you risking first?",
+        "Self-Found or regular Hardcore?"
+      ],
+      "sources": [
+        {
+          "label": "Blizzard, The WoW: Forever Hardcore Ruleset Goes Live February 4",
+          "url": "https://worldofwarcraft.blizzard.com/news/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4"
+        },
+        {
+          "label": "Blizzard forums: PTR Patch 1.60.2 Development Notes",
+          "url": "https://us.forums.blizzard.com/en/wow/t/ptr-patch-1602-development-notes/2453136/1"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_02_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_03_bullets.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_04_compare.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_05_bullets.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_06_bullets.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_07_questions.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "What We Skipped: Forever Podcast Episode 10",
+      "tab": "Podcast Follow-Up",
+      "category": "WoW: Forever, Podcast",
+      "synopsis": "Last week I told you how great Nora Mills was on the Forever Podcast; here's the news that was actually in it.",
+      "points": [
+        {
+          "text": "next patch \"basically spring\", \"early 2027ish\"",
+          "sub": "with a new outdoor zone, the first one built for level 60"
+        },
+        "that zone \"in the spirit of Blade's Edge\", with elite areas",
+        "Druid and Shaman talent tree revisions planned for the same patch, \"if we have the time\"",
+        {
+          "text": "Season of Discovery content: \"We didn't delete it. It's all still in the game files\"",
+          "sub": "plans to bring some of it back are already on the schedule"
+        },
+        "Kris Zierhut: \"We probably should have raised player health at the same time\" as creature health",
+        "creature health up 43% compared to Classic Era",
+        "bots making 44% less gold per account than in Classic Era",
+        {
+          "text": "the empty-looking LFG list was a bug, not a dead game",
+          "sub": "it pulled listings from every ruleset, then hid the ones you couldn't join"
+        },
+        "next episode in January; quotes here are from YouTube's auto-captions"
+      ],
+      "questions": [
+        "What do you want out of a level-60 zone?",
+        "Which Season of Discovery idea deserves to come back?"
+      ],
+      "sources": [
+        {
+          "label": "Forever Podcast episode 10: Design Philosophy",
+          "url": "https://www.youtube.com/watch?v=7ZpIqLlEYKw"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_06_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "youtube",
+          "id": "7ZpIqLlEYKw",
+          "caption": "Design Philosophy | Episode 10, The WoW: Forever Podcast",
+          "start": 0
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_06_02_bullets.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_06_03_quote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_06_04_longquote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_06_05_stats.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_06_06_questions.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Forever PvP Gear Is Getting Updated Too",
+      "tab": "PvP Gear",
+      "category": "WoW: Forever, PvP",
+      "synopsis": "After the raid loot rework, Blizzard says PvP gear is next, including the Rank 14 weapons.",
+      "points": [
+        "a player asking if PvP gear would be updated as well, and Blizzard answering \"Yes\"",
+        "epic PvP armor going to item level 68",
+        "epic PvP chests and legs going to item level 70",
+        "Rank 14 weapons, High Warlord and Grand Marshal, going to item level 68",
+        "and the stats on those weapons shifting toward Stamina",
+        {
+          "text": "Blizzard's timing on December 14: \"probably tomorrow\", then confirmed in the hotfixes",
+          "sub": "we didn't find it in the hotfix list as of December 18"
+        },
+        "fits with the Stamina change from the podcast: they want PvP fights to last longer"
+      ],
+      "questions": [
+        "More Stamina on Rank 14 weapons: better for PvP, or just slower?",
+        "Is anyone we know actually going for Rank 14?"
+      ],
+      "sources": [
+        {
+          "label": "Blizzard forums. Is PvP Gear going to be updated as well?",
+          "url": "https://us.forums.blizzard.com/en/wow/t/is-pvp-gear-going-to-be-updated-as-well/2450860/2"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_07_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_07_02_stats.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_07_03_bullets.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_07_04_bullets.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_07_05_questions.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Holiday Quick Hits: Winter Veil, Bundles and Sunwell",
+      "tab": "Holidays",
+      "category": "World of Warcraft: Holidays",
+      "synopsis": "Winter Veil is on through January 2, the shop is running sales, and Sunwell is being tested for Burning Crusade Classic.",
+      "points": [
+        "Winter Veil running December 15 through January 2",
+        "presents under the tree starting December 25",
+        "new this year: the Wearable Winter Veil Wreath and the Red-and-Greench Sweatsuit",
+        {
+          "text": "a chance at Winterrrgl's Pine-Powered Candy Cane Contraption mount",
+          "sub": "from the Greench daily, \"You're a Mean One…\""
+        },
+        "protecting the neighborhood trees from the Greench's minions if you're into housing",
+        "Build-a-Bundle: pick any four from nine shop mounts and pets, modern WoW only",
+        "Midnight at 50% off, and select bundles and mounts at 30% off; both sales through January 5",
+        "Sunwell Plateau on the Burning Crusade Classic PTR, December 18 to 21"
+      ],
+      "questions": [
+        "Which Winter Veil reward are you farming this year?",
+        "Anyone going back to Burning Crusade for Sunwell?"
+      ],
+      "sources": [
+        {
+          "label": "Blizzard: The Festive Feast of Winter Veil Fun Has Begun!",
+          "url": "https://worldofwarcraft.blizzard.com/news/24315750/the-festive-feast-of-winter-veil-fun-has-begun"
+        },
+        {
+          "label": "Blizzard: WoW Holiday Build-a-Bundle",
+          "url": "https://worldofwarcraft.blizzard.com/news/24315290/wow-holiday-build-a-bundle-pick-your-ride-pick-your-pals"
+        },
+        {
+          "label": "Blizzard: WoW Holiday Savings Await",
+          "url": "https://worldofwarcraft.blizzard.com/news/24315650/"
+        },
+        {
+          "label": "Blizzard forums: Sunwell Plateau PTR Testing",
+          "url": "https://us.forums.blizzard.com/en/wow/t/sunwell-plateau-ptr-testing-december-18-21/2450836/1"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_08_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_08_02_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_08_03_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_08_04_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_08_05_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_08_06_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_08_07_bullets.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_08_08_questions.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Xbox Is Rebuilding Its PC App in Rust",
+      "tab": "Xbox App",
+      "category": "Microsoft: Xbox",
+      "synopsis": "The Xbox PC app has a faster version in testing, rewritten in Rust, and anyone in the Insider program can try it.",
+      "points": [
+        "a small team rewriting the Xbox PC app in Rust",
+        "Xbox's numbers: boots in under two seconds and uses 70% less memory",
+        {
+          "text": "that's two weeks after making the current app 60% faster",
+          "sub": "so the 60% is the old app, not the Rust one"
+        },
+        "the current app being basically a web app, which is why it's felt slow on handhelds",
+        "Windows Central trying it: a lot faster, with a right-click menu that didn't always work",
+        {
+          "text": "the first experiment out of Xbox Labs",
+          "sub": "join the Xbox Insider Program, then the PC Preview under Xbox Labs"
+        },
+        "still a test, with no date for everyone else"
+      ],
+      "questions": [
+        "Do you ever open the Xbox app on PC, or is it just there?",
+        "If they can do this for the Xbox app, what should get it next: the Battle.net launcher?"
+      ],
+      "sources": [
+        {
+          "label": "Windows Central: Xbox on PC now has a Rust version in testing (secondary)",
+          "url": "https://www.windowscentral.com/gaming/xbox/xbox-on-pc-now-has-a-rust-version-in-testing-with-huge-performance-gains"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_09_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_09_02_stats.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_09_03_shot.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_09_04_bullets.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_09_05_questions.png",
+          "caption": ""
+        }
+      ]
+    }
+  ]
+}
