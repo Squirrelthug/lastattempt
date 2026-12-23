@@ -1,0 +1,819 @@
+{
+  "episode": "041",
+  "date": "2026-12-05",
+  "subtitle": "New Boss, Eclipse and Raid Week",
+  "logo": "../media/last_attempt_logo.png",
+  "intro": {
+    "heads_up": "Quick heads-up before we dive in: by the time this episode drops, the second round of Forever class tuning (December 7) is live, and Forever's raids open the next day, Wednesday December 9.",
+    "rundown": [
+      "a changing of the guard at the top of World of Warcraft",
+      "Forever's biggest weekly crowd in 15 years",
+      "two episodes of the WoW: Forever Podcast, on classes and on raids",
+      "Forever's raids opening December 9, and the tuning storm before them",
+      "a first real look at Midnight: Eclipse",
+      "Season 3's new reward systems",
+      "what's live on retail right now",
+      "how quiet Blizzard went on Midnight, and why it might have been on purpose",
+      "and we'll close out the news with what players are saying about retail, and Xbox opening up its consoles to developers"
+    ]
+  },
+  "items": [
+    {
+      "deck_only": true,
+      "title": "Last Attempt: A WoW Guildcast",
+      "tab": "Open",
+      "category": "Episode 041",
+      "synopsis": "",
+      "points": [],
+      "questions": [],
+      "sources": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_00_open.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Holly Longdale Steps Aside, Ion Hazzikostas Takes Over",
+      "tab": "New Boss",
+      "category": "World of Warcraft: Leadership",
+      "synopsis": "Holly Longdale is leaving the WoW executive producer chair for a new Blizzard role, and Ion Hazzikostas is stepping up to run World of Warcraft.",
+      "points": [
+        "Blizzard's post on November 30, signed by both of them",
+        "Holly: \"I'll be taking on a new role here at Blizzard, and Ion Hazzikostas is stepping up as the new executive producer\"",
+        "Holly led Classic first, then all of WoW as executive producer",
+        "her new team: \"Franchise Development & Strategic Ventures\"",
+        "Blizzard's legacy games getting a dedicated team: Warcraft, StarCraft, Diablo and Heroes of the Storm",
+        "the \"ventures\" part: bringing Blizzard's worlds to more people, across games, partnerships and more",
+        {
+          "text": "Ion: \"whichever version of the game you call home\"",
+          "sub": "and \"You'll hear more about what's next over the coming weeks and months\""
+        },
+        "the forums: \"Holly is out, Ion is in\", 860 posts in a week, opening with \"That's not a good sign\"",
+        "same week, Windows Central calling Heroes of the Storm \"well and truly back\""
+      ],
+      "questions": [
+        "Is Ion the right person to run WoW now that Forever is half the conversation?",
+        "What would you want a Blizzard legacy-games team to bring back first?"
+      ],
+      "sources": [
+        {
+          "label": "Blizzard: A Note from Holly Longdale and Ion Hazzikostas",
+          "url": "https://worldofwarcraft.blizzard.com/news/24315284/a-note-from-holly-longdale-and-ion-hazzikostas"
+        },
+        {
+          "label": "Blizzard forums: Holly is out, Ion is in (player thread)",
+          "url": "https://us.forums.blizzard.com/en/wow/t/x/2433859"
+        },
+        {
+          "label": "Windows Central: 'Heroes of the Storm' interview (secondary)",
+          "url": "https://www.windowscentral.com/gaming/blizzard/heroes-of-the-storm-interview-hots-is-well-and-truly-back"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_02_longquote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_03_bullets.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_04_quote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_05_stats.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_01_06_questions.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Forever by the Numbers: A 15-Year High",
+      "tab": "By the Numbers",
+      "category": "World of Warcraft: Forever, Community",
+      "synopsis": "Blizzard says Forever has more people playing weekly than WoW has had in 15 years, but there's still no hard player count.",
+      "points": [
+        "Holly Longdale on X, November 18: \"more people playing weekly than we've seen in World of Warcraft in 15 years\"",
+        {
+          "text": "15 years back puts us around Cataclysm",
+          "sub": "that's our math; Blizzard didn't name an expansion"
+        },
+        "one of the last big things Holly posted as executive producer",
+        "15,160,147 characters created, which is characters, not players",
+        "1.48 billion quests completed and 9.79 billion enemies defeated",
+        "140,764 guilds and 71,309,889 parties formed",
+        "196,851,761 player deaths, with Archmage Arugal the deadliest boss",
+        "28,938,569 PvP kills and 28,696,386 camping items used",
+        "still no player, peak or subscriber number, same as every record claim since launch"
+      ],
+      "questions": [
+        "Does a \"15-year high\" mean much without a number behind it?",
+        "Will Forever still be this busy once raids open December 9?"
+      ],
+      "sources": [
+        {
+          "label": "Holly Longdale on X: November 18",
+          "url": "https://x.com/TheWindstalker/status/2122843024791314913"
+        },
+        {
+          "label": "@Warcraft on X, By the Numbers, November 18",
+          "url": "https://x.com/Warcraft/status/2122842235263680581"
+        },
+        {
+          "label": "Warcraft Tavern, Largest Weekly Player Count in 15 Years: WoW Forever by the Numbers (secondary)",
+          "url": "https://www.warcrafttavern.com/forever/news/largest-weekly-player-count-in-15-years-wow-forever-by-the-numbers/"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_02_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_02_02_quote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_02_03_shot.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_02_04_shot.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_02_05_shot.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_02_06_questions.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "The WoW: Forever Podcast: Classes, Then Raids",
+      "tab": "Forever Podcast",
+      "category": "World of Warcraft: Forever, Podcast",
+      "synopsis": "Two episodes we haven't covered: episode 8 on class and gear philosophy, and episode 9 with the encounter team previewing the December 9 raids.",
+      "points": [
+        "episode 8, \"Catching Up On Classes\" (Nov 19): Kris Zierhut and Aidan Moon with Josh Corbett",
+        "Aidan on raid loot: \"I essentially want to get rid of\" BiS, with gear that changes by creature type and raid wing",
+        "Kris: you shouldn't \"ever solve a class problem with a set bonus\"",
+        "the review with Ion: \"we don't want to give players things we can't take back\", so Riptide lost its initial heal and Wild Growth got a cast time",
+        "the Balance Druid fixes they talked through, Moonfury out and Improved Starfire trimmed, went live November 25",
+        "episode 9, \"Get Ready for Raiding\" (Dec 3): Joardee with Michael Nuthals, Jay Hartman and Rowan Ryder",
+        "no PTR: tested by Blizzard's internal raid team; one-week lockouts on all three raids",
+        {
+          "text": "Barrow Deeps' final section behind a reputation door that takes \"more than a week\", which they call \"experimental\"",
+          "sub": "\"you can access like by far most of the raid before then\""
+        },
+        "a legendary healer staff, \"the Whispering Wood\": \"it is a healer staff, so you're not going to want to give it to your DPS\"",
+        "Onyxia \"much tougher now\", Deep Breath cleaned up, and \"you will want 40 people\"",
+        {
+          "text": "\"You can bleed an elemental boss\": no bleed or poison immunity on launch bosses, trash still has some",
+          "sub": "quotes from YouTube's auto-captions; name spellings may be off"
+        }
+      ],
+      "questions": [
+        "Would you actually swap gear boss to boss, or is BiS here to stay?",
+        "A rep-gated last boss: fun goal, or just a wall for your raid team?"
+      ],
+      "sources": [
+        {
+          "label": "Blizzard, Watch the WoW: Forever Podcast, Catching up on Classes",
+          "url": "https://worldofwarcraft.blizzard.com/news/24317086/watch-the-wow-forever-podcast-catching-up-on-classes"
+        },
+        {
+          "label": "YouTube, Catching Up On Classes | Episode 8, The WoW: Forever Podcast",
+          "url": "https://www.youtube.com/watch?v=67dDe3QgJtM"
+        },
+        {
+          "label": "Blizzard, Watch the WoW: Forever Podcast, Get Ready for Raiding",
+          "url": "https://worldofwarcraft.blizzard.com/news/24317684/watch-the-wow-forever-podcast-get-ready-for-raiding"
+        },
+        {
+          "label": "YouTube: Get Ready for Raiding ft. @Joardee | Episode 9, The WoW: Forever Podcast",
+          "url": "https://www.youtube.com/watch?v=dHjbjHEVsCQ"
+        },
+        {
+          "label": "Blizzard forums: Balance Druid Adjustments: November 25",
+          "url": "https://us.forums.blizzard.com/en/wow/t/balance-druid-adjustments-november-25/2429007/1"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_03_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "youtube",
+          "id": "67dDe3QgJtM",
+          "caption": "Catching Up On Classes | Episode 8, The WoW: Forever Podcast",
+          "start": 0
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_03_02_quote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_03_03_longquote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_03_04_art.png",
+          "caption": ""
+        },
+        {
+          "type": "youtube",
+          "id": "dHjbjHEVsCQ",
+          "caption": "Get Ready for Raiding ft. @Joardee | Episode 9, The WoW: Forever Podcast",
+          "start": 0
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_03_05_bullets.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_03_06_quote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_03_07_quote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_03_08_questions.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Raids on December 9, and a Tuning Storm Before Them",
+      "tab": "Raid Week",
+      "category": "World of Warcraft: Forever, Raids and Tuning",
+      "synopsis": "Forever's first three raids open December 9, and the week before brought a health overhaul, harder mobs and a Hunter nerf that lit up the forums.",
+      "points": [
+        "December 9, 3 pm PST, globally: Barrow Deeps, Hyjal Summit and Onyxia's Lair, all resetting at the same time weekly",
+        "Barrow Deeps: 10 players, eight bosses, entrances from Mount Hyjal, Winterspring and Blackmaw Hold",
+        "Hyjal Summit: 20 players, 13 bosses, multiple paths across the mountain",
+        "Onyxia's Lair: 40 players, fire resistance, and the Drakefire Amulet attunement chain",
+        {
+          "text": "December 1 hotfix: Stamina now 15 health per point (was 10), food, bandages and potions 25% stronger",
+          "sub": "Blizzard: about 25% more health while leveling, about 35% at 60 in dungeon or Honor gear"
+        },
+        "and to match it: outdoor enemies hitting 20% harder, 50+ dungeons 10% harder",
+        "December 4 and 7: class tuning because more players are reaching 60",
+        "every Hunter spec nerfed: Arcane Shot down about 30%, Hunter's Mark 143 to 90 attack power, Volley on a 30-second cooldown",
+        "the forums: \"Revert the Stamina and Damage hotfix\", 1,476 likes, and \"Just cancel WoW Forever at this point\", 1,471",
+        "\"What happened to no balancing until after raids were released?\""
+      ],
+      "questions": [
+        "Ten, twenty or forty: which raid is your group doing first?",
+        "Did the health change fix anything, or should Blizzard just have nerfed Hunters from the start?"
+      ],
+      "sources": [
+        {
+          "label": "Blizzard, World of Warcraft: Forever Raids Go Live December 9",
+          "url": "https://worldofwarcraft.blizzard.com/news/24320506/world-of-warcraft-forever-raids-go-live-december-9"
+        },
+        {
+          "label": "Blizzard, WoW: Forever Hotfixes, December 4, 2026 (December 1 section)",
+          "url": "https://worldofwarcraft.blizzard.com/news/24315281/wow-forever-hotfixes-december-4-2026"
+        },
+        {
+          "label": "Blizzard forums: Class Tuning Incoming: December 4, 7",
+          "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971"
+        },
+        {
+          "label": "Blizzard forums: Revert the Stamina and Damage hotfix (player thread)",
+          "url": "https://us.forums.blizzard.com/en/wow/t/x/2435340"
+        },
+        {
+          "label": "Blizzard forums: Blizzard just demolished the hunter class (player thread)",
+          "url": "https://us.forums.blizzard.com/en/wow/t/x/2438938"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_04_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_04_02_stats.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_04_03_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_04_04_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_04_05_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_04_06_stats.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_04_07_bullets.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_04_08_quote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_04_09_questions.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Midnight: Eclipse Revealed",
+      "tab": "Eclipse",
+      "category": "Midnight: Eclipse",
+      "synopsis": "Blizzard finally showed Midnight's next big update: the fight with Xal'atath in the Worldcore, a new zone, a legendary and new Paladin races.",
+      "points": [
+        "the Light-wielding forces of Azeroth going after Xal'atath deep within the Worldcore",
+        "new zone, the Mantle Vault: Titan vaults, the crystalline Thraegar, and the Deepskar Empire of kobolds, troggs and drogbar led by the niffen",
+        "The Worldcore: an 8-boss raid with Xal'atath herself at the end",
+        {
+          "text": "Midnight's Edge, the first legendary of the Worldsoul Saga, a caster dagger from the Worldcore raid",
+          "sub": "Blizzard: \"not the Blade of the Black Empire\", and killing the raid is only one step"
+        },
+        "Night Elf, Forsaken and Darkspear Troll Paladins",
+        "a new lair boss, Noctinaxx, an azerite bat in The Gearhold, plus Thraegar's Stand as a new dungeon",
+        "Season 3 Mythic+: The Underrot, Iron Docks, Sanguine Depths, The Stonecore, Uldaman, Magisters' Terrace and Maisara Cavern",
+        "a new top-5% Mythic+ reward tier, plus new Delves and a Delve nemesis, Astalor Bloodsworn",
+        "Housing: showcase, copy-paste and multi-select",
+        "no release date yet, but the raid has been on the PTR since December 3"
+      ],
+      "questions": [
+        "Night Elf and Forsaken Paladins: lore problem or overdue?",
+        "Is a caster dagger the legendary you wanted to end Xal'atath's story?"
+      ],
+      "sources": [
+        {
+          "label": "Blizzard, World of Warcraft: Midnight \"Eclipse\" Overview",
+          "url": "https://worldofwarcraft.blizzard.com/news/24315285/world-of-warcraft-midnight-eclipse-overview"
+        },
+        {
+          "label": "Blizzard forums, Midnight: Eclipse Raid Testing Schedule",
+          "url": "https://us.forums.blizzard.com/en/wow/t/midnight-eclipse-raid-testing-schedule/2434846"
+        },
+        {
+          "label": "Blizzard forums, Midnight: Eclipse PTR Development Notes",
+          "url": "https://us.forums.blizzard.com/en/wow/t/midnight-eclipse-ptr-development-notes/2437748"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_02_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_03_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_04_shot.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_05_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_06_bullets.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_07_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_08_bullets.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_05_09_questions.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Season 3 Rewards: Fabled Gear and a PvP Journey",
+      "tab": "Season 3",
+      "category": "Midnight: Season 3",
+      "synopsis": "Blizzard is reworking Season 3's rewards: Fabled gear for the hardest content, Voidcores pushed later, and a PvP track that pays out for any PvP.",
+      "points": [
+        "Fabled items: a new category of powerful gear made at the Catalyst",
+        "Fabled Embers from Mythic raid bosses and 16+ keystone dungeons, with a rising weekly cap",
+        "new Fabled stats: Chronosurge, Critical Overpower, Readiness, Reaping, Spirit, Vigilance and Warding",
+        "about four Fabled items a season if you're consistently clearing high-end content",
+        "Voidcores \"felt too good\" in Curse of Ula'tek, so they now start later, after Eclipse",
+        {
+          "text": "the PvP Journey: a Warband-wide seasonal track that rewards any PvP, not just rated",
+          "sub": "Gladiator mounts and top titles stay prestigious"
+        },
+        "tier sets: Void-infused, and \"more complex than the Season 2 set bonuses\"",
+        "the forums: the PvP Journey post at 259 posts and 621 likes in two days"
+      ],
+      "questions": [
+        "Are Fabled items a fair reward for the top end, or a new gap between players?",
+        "Would the PvP Journey get you to queue for battlegrounds again?"
+      ],
+      "sources": [
+        {
+          "label": "Blizzard: Reflecting on Midnight Season 2 Rewards and Upcoming Reward Changes",
+          "url": "https://worldofwarcraft.blizzard.com/news/24316984/reflecting-on-midnight-season-2-rewards-and-upcoming-reward-changes"
+        },
+        {
+          "label": "Blizzard forums: Introducing the PvP Journey in Midnight Season 3",
+          "url": "https://us.forums.blizzard.com/en/wow/t/introducing-the-pvp-journey-in-midnight-season-3/2437761/1"
+        },
+        {
+          "label": "Blizzard forums, Feedback: Midnight Season 3 Tier Set Design",
+          "url": "https://us.forums.blizzard.com/en/wow/t/feedback-midnight-season-3-tier-set-design/2437755/1"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_06_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_06_02_shot.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_06_03_shot.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_06_04_quote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_06_05_bullets.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_06_06_questions.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Retail Right Now: Echoes, Talebound and a UI Wipe",
+      "tab": "Retail Now",
+      "category": "Midnight: Live",
+      "synopsis": "December 1 brought Echoes of the Worldcore, Talebound and Turbulent Timeways to retail, plus a bug that wiped some players' UI and keybinds.",
+      "points": [
+        "Echoes of the Worldcore and Talebound both live since December 1",
+        "Turbulent Timeways: eight weeks of Timewalking through January 26, BfA through Dragonflight, then Classic and Mists",
+        "\"Mastery of the Timeways\" for 30% XP after four Timewalking dungeons, and the Markeet of the Infinite Skyriding Mount",
+        "the forums: \"Talebound is so bad it's genuinely embarrassing\", 172 posts",
+        {
+          "text": "the bug: logging in wiped UI layouts, macros and keybinds for some players",
+          "sub": "Linxy, December 4: root cause addressed, still looking at \"whether previously lost settings can be restored\""
+        },
+        "1,516 likes on that thread, more than any other retail thread on the forums this week",
+        "retail hotfix lists back on November 24 and December 4, after nothing since November 6",
+        "BCC Anniversary: Fury of the Sunwell arrives January 14"
+      ],
+      "questions": [
+        "Has anyone actually played Talebound past the first night?",
+        "Did either of you lose your UI or keybinds, and do you keep a backup?"
+      ],
+      "sources": [
+        {
+          "label": "Blizzard forums: Game just deleted ALL my UI presets (Linxy)",
+          "url": "https://us.forums.blizzard.com/en/wow/t/game-just-deleted-all-my-ui-presets/2435830/173"
+        },
+        {
+          "label": "Blizzard: Take a Timely Ride on Turbulent Timeways December 1 to January 26",
+          "url": "https://worldofwarcraft.blizzard.com/news/24315283/take-a-timely-ride-on-turbulent-timeways-december-1-to-january-26"
+        },
+        {
+          "label": "Blizzard, Midnight: Echoes of the Worldcore Content Update Notes",
+          "url": "https://worldofwarcraft.blizzard.com/news/24317868/midnight-echoes-of-the-worldcore-content-update-notes"
+        },
+        {
+          "label": "Blizzard forums: Talebound is so bad it's genuinely embarrassing (player thread)",
+          "url": "https://us.forums.blizzard.com/en/wow/t/x/2437101"
+        },
+        {
+          "label": "Blizzard, BCCA: Fury of the Sunwell Arrives January 14",
+          "url": "https://worldofwarcraft.blizzard.com/news/24316572/bcca-fury-of-the-sunwell-arrives-january-14"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_07_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_07_02_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_07_03_art.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_07_04_quote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_07_05_longquote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_07_06_questions.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "The Quiet Month: Clearing the Stage for Forever",
+      "tab": "Quiet Month",
+      "category": "Midnight: Blizzard's News",
+      "synopsis": "For Forever's first weeks, Blizzard all but stopped talking about Midnight, and it looks like they were giving Forever a clean launch.",
+      "points": [
+        "our count: Blizzard's posts about Midnight vs Forever, week by week, on the forums, the news site and Bluesky",
+        "Forever's two launch weeks: only 11% about Midnight",
+        "no retail hotfix list from November 6 to November 24",
+        {
+          "text": "then, at about four weeks: Echoes notes, the Eclipse reveal and the Season 3 rewards post, all in a few days",
+          "sub": "week of November 30, Blizzard's own forum posts: 22 Midnight topics, 5 Forever"
+        },
+        "the WoW Celebration Pass, a thank-you for Forever's launch, covers Forever, Classic and \"Modern WoW\", but not Midnight",
+        "our read: a clean stage for Forever, then right back to Midnight. Blizzard never said why"
+      ],
+      "extra_html": "<div class=\"n\"><b>Midnight's share of Blizzard's WoW posts:</b></div><table class=\"tbl\"><tr><th>Week of</th><th>Midnight share</th><th>What was going on</th></tr><tr><td>Aug</td><td>92-100%</td><td>before Forever's beta</td></tr><tr><td>Sep 21</td><td>16%</td><td>Forever beta</td></tr><tr><td>Oct 12</td><td>49%</td><td>12.1.5 launch week</td></tr><tr class=\"now\"><td>Nov 2</td><td>11%</td><td>Forever launches</td></tr><tr class=\"now\"><td>Nov 9</td><td>11%</td><td>Forever week two</td></tr><tr><td>Nov 16</td><td>52%</td><td>12.1.7 and Talebound dates</td></tr><tr><td>Nov 30</td><td>22 vs 5 topics</td><td>Eclipse reveal, Season 3 posts</td></tr></table><div class=\"chart-cap\">Our count. Nov 30 is a raw topic count from Blizzard's forum tracker, a slightly different method.</div>",
+      "questions": [
+        "Was going quiet on retail the right call for a launch this big?",
+        "Did you notice the silence, or were you too busy in Forever to care?"
+      ],
+      "sources": [
+        {
+          "label": "Blizzard: Get More from World of Warcraft with the WoW Celebration Pass",
+          "url": "https://worldofwarcraft.blizzard.com/news/24315646/get-more-from-world-of-warcraft-with-the-wow-celebration-pass"
+        },
+        {
+          "label": "Blizzard, World of Warcraft: Midnight \"Eclipse\" Overview",
+          "url": "https://worldofwarcraft.blizzard.com/news/24315285/world-of-warcraft-midnight-eclipse-overview"
+        },
+        {
+          "label": "Blizzard, Hotfixes: November 24, 2026",
+          "url": "https://worldofwarcraft.blizzard.com/news/24307310/hotfixes-november-24-2026"
+        },
+        {
+          "label": "Blizzard forums: Blizzard tracker (source of the counts)",
+          "url": "https://us.forums.blizzard.com/en/wow/groups/blizzard-tracker/posts"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_08_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_08_02_stats.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_08_03_timeline.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_08_04_stats.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_08_05_questions.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "What Players Are Saying About Retail",
+      "tab": "Retail Talk",
+      "category": "Midnight: Community",
+      "synopsis": "Forever still owns the forums, but this week some Forever players were talking about going back to Midnight.",
+      "points": [
+        "45 of the 50 most active forum threads this week are in Forever General Discussion",
+        "most of them angry about the December 1 hotfix and the Hunter nerfs",
+        "\"Back to Midnight\": \"I had forgotten how much more fun Midnight is than Forever\", 226 posts",
+        "\"Truth is, if this game is to last, it needs more retail features\", posted in the Forever forum",
+        "\"Give us Flex Raiding! Enough!\": \"So far, it's all Classic and no Plus!\", 477 posts",
+        {
+          "text": "from the Talebound thread: new players might \"think 'Oh, Retail is really bad I guess'\"",
+          "sub": "the same poster: \"Retail WoW gameplay is so much better\""
+        },
+        "earlier: \"Why cant 'retail' be forever--ized?\", and Windows Central calling Forever \"a big wake-up call\" for Blizzard"
+      ],
+      "questions": [
+        "Is the grass greener in Midnight now that Forever has hit its first rough patch?",
+        "Should Forever get retail features like flex raiding, or would that ruin it?"
+      ],
+      "sources": [
+        {
+          "label": "Blizzard forums: Back to Midnight (player thread)",
+          "url": "https://us.forums.blizzard.com/en/wow/t/x/2436328"
+        },
+        {
+          "label": "Blizzard forums: Truth is, if this game is to last, it needs more retail features (player thread)",
+          "url": "https://us.forums.blizzard.com/en/wow/t/x/2436363"
+        },
+        {
+          "label": "Blizzard forums: Give us Flex Raiding! Enough! (player thread)",
+          "url": "https://us.forums.blizzard.com/en/wow/t/x/2434134"
+        },
+        {
+          "label": "Blizzard forums. Why cant \"retail\" be forever--ized? (player thread)",
+          "url": "https://us.forums.blizzard.com/en/wow/t/x/2418948"
+        },
+        {
+          "label": "Windows Central: 'World of Warcraft Forever' delivers numbers not seen in 15 years (opinion)",
+          "url": "https://www.windowscentral.com/gaming/blizzard/world-of-warcraft-forever-delivers-numbers-not-seen-in-15-years-highlighting-everything-terrible-in-retail"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_09_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_09_02_stats.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_09_03_quote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_09_04_quote.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_09_05_questions.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Xbox: Your Console Is Now a Dev Kit",
+      "tab": "Xbox",
+      "category": "Microsoft & Xbox",
+      "synopsis": "Under Asha Sharma, Xbox is making it much easier to build games for it: retail consoles can now be used as development kits.",
+      "points": [
+        "announced December 2; Asha Sharma has led Xbox since taking over from Phil Spencer in February",
+        "ID@Xbox developers can turn a store-bought Xbox Series X|S into a dev kit, no dedicated hardware needed",
+        {
+          "text": "up-front concept approval removed, saving up to 14 business days",
+          "sub": "identity, legal, safety and release certification checks stay; check Xbox Wire before quoting exact timings"
+        },
+        "private playtests for up to 10,000 players across PC and console before certification",
+        "a new shader compiler: 4 to 5 times faster, up to 16% better runtime performance",
+        "Sharma: more coming in the new year",
+        "same week: Halo Studios staying on Halo under Activision, and Xbox buying Methodical Games"
+      ],
+      "questions": [
+        "Does opening up retail consoles bring back the Xbox Live Indie Games days?",
+        "Would cheaper Xbox development make a WoW-on-Xbox port any more likely?"
+      ],
+      "sources": [
+        {
+          "label": "Pure Xbox: Asha Sharma Reveals 12 New Improvements Coming To Xbox Game Developers",
+          "url": "https://www.purexbox.com/news/2026/12/asha-sharma-reveals-12-new-improvements-coming-to-xbox-game-developers"
+        },
+        {
+          "label": "Gematsu: Xbox announces developer updates for performance, shipping, and testing",
+          "url": "https://www.gematsu.com/2026/12/xbox-announces-developer-updates-for-performance-shipping-and-testing"
+        },
+        {
+          "label": "TweakTown: Xbox officially turns retail consoles into devkits for indie developers",
+          "url": "https://www.tweaktown.com/news/115063/xbox-officially-turns-retail-consoles-into-devkits-for-indie-developers/index.html"
+        },
+        {
+          "label": "Windows Central: Halo Studios will continue supporting Halo games under Activision",
+          "url": "https://www.windowscentral.com/gaming/halo/halo-studios-will-continue-supporting-under-activision"
+        },
+        {
+          "label": "Windows Central: Xbox acquires Methodical Games to help rebuild Halo",
+          "url": "https://www.windowscentral.com/gaming/halo/xbox-and-activision-acquire-methodical-games-to-lead-halo-respawn-and-infinity-ward-alumni-in-tow"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "../media/slides/slide_10_01_title.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_10_02_bullets.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_10_03_stats.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_10_04_bullets.png",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "../media/slides/slide_10_05_questions.png",
+          "caption": ""
+        }
+      ]
+    }
+  ]
+}
