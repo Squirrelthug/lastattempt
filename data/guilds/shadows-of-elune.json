@@ -99,7 +99,7 @@
     "realm": 3
    },
    "heroic": {
-    "world": 9005,
+    "world": 9006,
     "region": 2937,
     "realm": 23
    },
@@ -822,7 +822,7 @@
     "achievement_points": 34665,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-23T00:52:49.000Z",
+    "last_crawled_at": "2026-12-24T02:06:01.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Ellyriax",
     "profile_banner": "alliancebanner1"
    }
@@ -3307,7 +3307,7 @@
     "achievement_points": 40380,
     "region": "us",
     "realm": "Thrall",
-    "last_crawled_at": "2026-12-14T06:31:43.000Z",
+    "last_crawled_at": "2026-12-24T01:27:20.000Z",
     "profile_url": "https://raiderio.com/characters/us/thrall/Silvaana",
     "profile_banner": "alliancebanner1"
    }
@@ -4402,10 +4402,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 37240,
+    "achievement_points": 37245,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-15T22:08:47.000Z",
+    "last_crawled_at": "2026-12-24T07:28:16.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Ariell\u00e1",
     "profile_banner": "alliancebanner1"
    }
@@ -5141,10 +5141,10 @@
     "active_spec_role": "DPS",
     "gender": "male",
     "faction": "horde",
-    "achievement_points": 41350,
+    "achievement_points": 41355,
     "region": "us",
     "realm": "Lothar",
-    "last_crawled_at": "2026-12-23T00:52:50.000Z",
+    "last_crawled_at": "2026-12-24T12:13:25.000Z",
     "profile_url": "https://raiderio.com/characters/us/lothar/Mobius",
     "profile_banner": "alliancebanner1"
    }
@@ -5846,7 +5846,7 @@
     "achievement_points": 48255,
     "region": "us",
     "realm": "Area 52",
-    "last_crawled_at": "2026-12-22T03:21:53.000Z",
+    "last_crawled_at": "2026-12-24T10:38:42.000Z",
     "profile_url": "https://raiderio.com/characters/us/area-52/Feralevoker",
     "profile_banner": "hordebanner1"
    }
