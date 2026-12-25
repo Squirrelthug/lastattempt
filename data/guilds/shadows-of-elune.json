@@ -1377,10 +1377,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 34655,
+    "achievement_points": 34675,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-17T10:07:03.000Z",
+    "last_crawled_at": "2026-12-25T09:51:18.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Helenax",
     "profile_banner": "alliancebanner1"
    }
@@ -4441,7 +4441,7 @@
     "achievement_points": 37245,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-24T19:46:49.000Z",
+    "last_crawled_at": "2026-12-25T04:19:47.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Aribelle",
     "profile_banner": "alliancebanner18"
    }
@@ -9353,10 +9353,10 @@
     "active_spec_role": "DPS",
     "gender": "male",
     "faction": "alliance",
-    "achievement_points": 49460,
+    "achievement_points": 49470,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-23T00:52:50.000Z",
+    "last_crawled_at": "2026-12-25T00:36:03.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Ishymaell",
     "profile_banner": "alliancebanner1"
    }
@@ -12758,7 +12758,7 @@
     "achievement_points": 20560,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-23T00:52:51.000Z",
+    "last_crawled_at": "2026-12-24T23:02:33.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Staszia",
     "profile_banner": "alliancebanner1"
    }
