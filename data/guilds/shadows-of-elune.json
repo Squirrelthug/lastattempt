@@ -1308,7 +1308,7 @@
     "achievement_points": 22665,
     "region": "us",
     "realm": "Galakrond",
-    "last_crawled_at": "2026-12-22T03:21:48.000Z",
+    "last_crawled_at": "2026-12-26T01:31:49.000Z",
     "profile_url": "https://raiderio.com/characters/us/galakrond/Salenias",
     "profile_banner": "hordebanner1"
    }
@@ -1875,16 +1875,16 @@
    "rank": 5,
    "character": {
     "name": "Boother",
-    "race": "Lightforged Draenei",
+    "race": "Human",
     "class": "Paladin",
-    "active_spec_name": "Holy",
-    "active_spec_role": "HEALING",
-    "gender": "female",
+    "active_spec_name": "Protection",
+    "active_spec_role": "TANK",
+    "gender": "male",
     "faction": "alliance",
     "achievement_points": 26725,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-11-04T19:25:22.000Z",
+    "last_crawled_at": "2026-12-26T00:35:22.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Boother",
     "profile_banner": "alliancebanner1"
    }
@@ -1971,10 +1971,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "horde",
-    "achievement_points": 45935,
+    "achievement_points": 45955,
     "region": "us",
     "realm": "Eredar",
-    "last_crawled_at": "2026-12-23T13:40:06.000Z",
+    "last_crawled_at": "2026-12-26T03:44:57.000Z",
     "profile_url": "https://raiderio.com/characters/us/eredar/Space",
     "profile_banner": "classbanner_death-knight1"
    }
@@ -4351,7 +4351,7 @@
     "achievement_points": 37245,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-24T22:12:50.000Z",
+    "last_crawled_at": "2026-12-26T07:00:57.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Kez\u00ed",
     "profile_banner": "alliancebanner18"
    }
@@ -4441,7 +4441,7 @@
     "achievement_points": 37245,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-25T04:19:47.000Z",
+    "last_crawled_at": "2026-12-26T06:31:28.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Aribelle",
     "profile_banner": "alliancebanner18"
    }
@@ -4727,10 +4727,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 32015,
+    "achievement_points": 32040,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-21T15:47:46.000Z",
+    "last_crawled_at": "2026-12-26T01:04:50.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Arathemis",
     "profile_banner": "alliancebanner1"
    }
@@ -5105,10 +5105,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 22530,
+    "achievement_points": 22540,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-23T03:32:54.000Z",
+    "last_crawled_at": "2026-12-26T02:07:58.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Athina",
     "profile_banner": "alliancebanner1"
    }
@@ -5537,10 +5537,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 37185,
+    "achievement_points": 37245,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-10-25T05:45:42.000Z",
+    "last_crawled_at": "2026-12-26T03:44:55.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Azirie",
     "profile_banner": "alliancebanner1"
    }
@@ -9572,7 +9572,7 @@
     "achievement_points": 27775,
     "region": "us",
     "realm": "Area 52",
-    "last_crawled_at": "2026-12-23T00:52:50.000Z",
+    "last_crawled_at": "2026-12-25T23:00:16.000Z",
     "profile_url": "https://raiderio.com/characters/us/area-52/Nightstotems",
     "profile_banner": "alliancebanner1"
    }
@@ -12380,7 +12380,7 @@
     "achievement_points": 23715,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-10-22T05:26:34.000Z",
+    "last_crawled_at": "2026-12-26T00:39:25.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Unlickthis",
     "profile_banner": "alliancebanner1"
    }
