@@ -981,10 +981,10 @@
     "active_spec_role": "HEALING",
     "gender": "female",
     "faction": "horde",
-    "achievement_points": 41335,
+    "achievement_points": 41385,
     "region": "us",
     "realm": "Lothar",
-    "last_crawled_at": "2026-11-02T04:21:50.000Z",
+    "last_crawled_at": "2026-12-26T20:35:01.000Z",
     "profile_url": "https://raiderio.com/characters/us/lothar/Winky",
     "profile_banner": "hordebanner1"
    }
@@ -4640,7 +4640,7 @@
     "achievement_points": 37245,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-24T22:57:53.000Z",
+    "last_crawled_at": "2026-12-26T21:34:42.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Zar\u00ed",
     "profile_banner": "alliancebanner1"
    }
@@ -4871,10 +4871,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 26345,
+    "achievement_points": 26365,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-25T15:29:43.000Z",
+    "last_crawled_at": "2026-12-26T17:45:07.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Gealtachta",
     "profile_banner": "alliancebanner18"
    }
@@ -5126,7 +5126,7 @@
     "achievement_points": 37245,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-24T22:33:10.000Z",
+    "last_crawled_at": "2026-12-26T21:21:42.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Rosal\u00ed",
     "profile_banner": "alliancebanner1"
    }
@@ -6455,10 +6455,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 32015,
+    "achievement_points": 32040,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-22T03:21:51.000Z",
+    "last_crawled_at": "2026-12-26T15:30:38.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Lavamage",
     "profile_banner": "alliancebanner1"
    }
@@ -9101,10 +9101,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 18480,
+    "achievement_points": 20475,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-10-22T05:25:50.000Z",
+    "last_crawled_at": "2026-12-26T20:28:30.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Pikachew",
     "profile_banner": "alliancebanner1"
    }
@@ -9842,7 +9842,7 @@
     "achievement_points": 34665,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-23T03:23:46.000Z",
+    "last_crawled_at": "2026-12-26T21:17:29.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Lusty",
     "profile_banner": "alliancebanner1"
    }
@@ -12758,7 +12758,7 @@
     "achievement_points": 20560,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-24T23:02:33.000Z",
+    "last_crawled_at": "2026-12-26T21:38:07.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Staszia",
     "profile_banner": "alliancebanner1"
    }
