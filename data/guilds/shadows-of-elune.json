@@ -2821,7 +2821,7 @@
     "achievement_points": 29740,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-23T00:52:49.000Z",
+    "last_crawled_at": "2026-12-27T13:30:39.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Cornfucius",
     "profile_banner": "alliancebanner4"
    }
@@ -4441,7 +4441,7 @@
     "achievement_points": 37245,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-26T06:31:28.000Z",
+    "last_crawled_at": "2026-12-27T22:08:29.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Aribelle",
     "profile_banner": "alliancebanner18"
    }
@@ -4730,7 +4730,7 @@
     "achievement_points": 32040,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-26T01:04:50.000Z",
+    "last_crawled_at": "2026-12-27T16:43:42.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Arathemis",
     "profile_banner": "alliancebanner1"
    }
@@ -4874,7 +4874,7 @@
     "achievement_points": 26365,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-26T17:45:07.000Z",
+    "last_crawled_at": "2026-12-27T16:57:42.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Gealtachta",
     "profile_banner": "alliancebanner18"
    }
@@ -6458,7 +6458,7 @@
     "achievement_points": 32040,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-26T15:30:38.000Z",
+    "last_crawled_at": "2026-12-27T16:32:35.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Lavamage",
     "profile_banner": "alliancebanner1"
    }
@@ -9565,14 +9565,14 @@
     "name": "Nightstotems",
     "race": "Dark Iron Dwarf",
     "class": "Shaman",
-    "active_spec_name": "Elemental",
-    "active_spec_role": "DPS",
+    "active_spec_name": "Restoration",
+    "active_spec_role": "HEALING",
     "gender": "male",
     "faction": "alliance",
     "achievement_points": 27795,
     "region": "us",
     "realm": "Area 52",
-    "last_crawled_at": "2026-12-27T00:57:50.000Z",
+    "last_crawled_at": "2026-12-27T21:29:36.000Z",
     "profile_url": "https://raiderio.com/characters/us/area-52/Nightstotems",
     "profile_banner": "alliancebanner1"
    }
@@ -11207,10 +11207,10 @@
     "active_spec_role": "DPS",
     "gender": "male",
     "faction": "alliance",
-    "achievement_points": 32015,
+    "achievement_points": 32040,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-22T03:21:50.000Z",
+    "last_crawled_at": "2026-12-27T16:25:11.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Lavapaladin",
     "profile_banner": "alliancebanner1"
    }
@@ -12215,10 +12215,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 18690,
+    "achievement_points": 18700,
     "region": "us",
     "realm": "Zul'jin",
-    "last_crawled_at": "2026-12-25T16:43:01.000Z",
+    "last_crawled_at": "2026-12-27T15:08:16.000Z",
     "profile_url": "https://raiderio.com/characters/us/zuljin/Raelock",
     "profile_banner": "alliancebanner1"
    }
