@@ -509,14 +509,14 @@
     "name": "Hialoshi",
     "race": "Draenei",
     "class": "Shaman",
-    "active_spec_name": "Elemental",
-    "active_spec_role": "DPS",
+    "active_spec_name": "Restoration",
+    "active_spec_role": "HEALING",
     "gender": "female",
     "faction": "alliance",
     "achievement_points": 25255,
     "region": "us",
     "realm": "Dalaran",
-    "last_crawled_at": "2026-12-22T03:21:53.000Z",
+    "last_crawled_at": "2026-12-29T22:56:34.000Z",
     "profile_url": "https://raiderio.com/characters/us/dalaran/Hialoshi",
     "profile_banner": "alliancebanner1"
    }
@@ -2043,10 +2043,10 @@
     "active_spec_role": "TANK",
     "gender": "male",
     "faction": "alliance",
-    "achievement_points": 23225,
+    "achievement_points": 23245,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-23T00:52:49.000Z",
+    "last_crawled_at": "2026-12-29T23:07:26.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Cupcak\u00eb",
     "profile_banner": "alliancebanner1"
    }
@@ -4438,10 +4438,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 37245,
+    "achievement_points": 37255,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-27T22:08:29.000Z",
+    "last_crawled_at": "2026-12-29T20:29:20.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Aribelle",
     "profile_banner": "alliancebanner18"
    }
@@ -4871,10 +4871,10 @@
     "active_spec_role": "DPS",
     "gender": "female",
     "faction": "alliance",
-    "achievement_points": 26365,
+    "achievement_points": 26415,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-27T16:57:42.000Z",
+    "last_crawled_at": "2026-12-29T17:45:24.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Gealtachta",
     "profile_banner": "alliancebanner18"
    }
@@ -5141,10 +5141,10 @@
     "active_spec_role": "DPS",
     "gender": "male",
     "faction": "horde",
-    "achievement_points": 41365,
+    "achievement_points": 41395,
     "region": "us",
     "realm": "Lothar",
-    "last_crawled_at": "2026-12-25T21:15:28.000Z",
+    "last_crawled_at": "2026-12-29T18:50:13.000Z",
     "profile_url": "https://raiderio.com/characters/us/lothar/Mobius",
     "profile_banner": "alliancebanner1"
    }
@@ -6890,7 +6890,7 @@
     "achievement_points": 25190,
     "region": "us",
     "realm": "Tichondrius",
-    "last_crawled_at": "2026-12-23T00:52:50.000Z",
+    "last_crawled_at": "2026-12-29T22:50:58.000Z",
     "profile_url": "https://raiderio.com/characters/us/tichondrius/Thalmaerix",
     "profile_banner": "hordebanner1"
    }
@@ -8510,7 +8510,7 @@
     "achievement_points": 23245,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-23T00:52:50.000Z",
+    "last_crawled_at": "2026-12-29T23:07:25.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Lockjom",
     "profile_banner": "alliancebanner1"
    }
@@ -9565,14 +9565,14 @@
     "name": "Nightstotems",
     "race": "Dark Iron Dwarf",
     "class": "Shaman",
-    "active_spec_name": "Restoration",
-    "active_spec_role": "HEALING",
+    "active_spec_name": "Elemental",
+    "active_spec_role": "DPS",
     "gender": "male",
     "faction": "alliance",
     "achievement_points": 27795,
     "region": "us",
     "realm": "Area 52",
-    "last_crawled_at": "2026-12-27T21:29:36.000Z",
+    "last_crawled_at": "2026-12-29T20:00:08.000Z",
     "profile_url": "https://raiderio.com/characters/us/area-52/Nightstotems",
     "profile_banner": "alliancebanner1"
    }
@@ -11642,7 +11642,7 @@
     "achievement_points": 37255,
     "region": "us",
     "realm": "Illidan",
-    "last_crawled_at": "2026-12-28T21:33:04.000Z",
+    "last_crawled_at": "2026-12-29T21:45:28.000Z",
     "profile_url": "https://raiderio.com/characters/us/illidan/Azir\u00e1",
     "profile_banner": "alliancebanner1"
    }
@@ -11693,10 +11693,10 @@
     "active_spec_role": "TANK",
     "gender": "male",
     "faction": "alliance",
-    "achievement_points": 41150,
+    "achievement_points": 41600,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-10-22T05:25:50.000Z",
+    "last_crawled_at": "2026-12-29T19:26:25.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Tankly",
     "profile_banner": "alliancebanner1"
    }
@@ -12758,7 +12758,7 @@
     "achievement_points": 20560,
     "region": "us",
     "realm": "Lightbringer",
-    "last_crawled_at": "2026-12-28T04:10:23.000Z",
+    "last_crawled_at": "2026-12-29T21:36:09.000Z",
     "profile_url": "https://raiderio.com/characters/us/lightbringer/Staszia",
     "profile_banner": "alliancebanner1"
    }
